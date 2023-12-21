@@ -1,0 +1,2609 @@
+<?xml version="1.0" standalone="no"?>
+<MainTab>
+  <ModuleSelectInfo>
+    <mi_moduleversion>3.8.0.0</mi_moduleversion>
+    <mi_xmlfile>ASD_WP_Lite_1_0_2156x.xml</mi_xmlfile>
+    <mi_xmlpath>.\</mi_xmlpath>
+    <mi_modulename>ASD_WP_LITE</mi_modulename>
+    <mi_isblockmodule>true</mi_isblockmodule>
+    <mi_sourcecode />
+    <mi_headercount>0</mi_headercount>
+  </ModuleSelectInfo>
+  <LabelInfo>
+    <mi_numlabel>13</mi_numlabel>
+    <mi_pinlabels>Speed</mi_pinlabels>
+    <mi_pinlabels>Throttle</mi_pinlabels>
+    <mi_pinlabels>RPM</mi_pinlabels>
+    <mi_pinlabels>VIN_AUX1</mi_pinlabels>
+    <mi_pinlabels>VIN_AUX2</mi_pinlabels>
+    <mi_pinlabels>Gear</mi_pinlabels>
+    <mi_pinlabels>EN</mi_pinlabels>
+    <mi_pinlabels>MUTE</mi_pinlabels>
+    <mi_pinlabels>KS</mi_pinlabels>
+    <mi_pinlabels>State</mi_pinlabels>
+    <mi_pinlabels>Audio</mi_pinlabels>
+    <mi_pinlabels>Mode</mi_pinlabels>
+    <mi_pinlabels>Debug</mi_pinlabels>
+  </LabelInfo>
+  <CellSettings>
+    <cell_name>ASD_WP_Lite_v1_0</cell_name>
+    <cell_friendly>ASD_WP_Lite_v1_0</cell_friendly>
+    <cell_description>ASD_WP_Lite_v1_0</cell_description>
+    <cell_tooltip>ASD_WP_Lite_v1_0</cell_tooltip>
+    <cell_category>ASD_Toolbox</cell_category>
+    <cell_subcategory>WavProcessor</cell_subcategory>
+    <cell_alg_friendly>ASD_WP_Lite_v1_0Alg</cell_alg_friendly>
+    <cell_stackType>None</cell_stackType>
+    <cell_precision>Single</cell_precision>
+    <cell_paramArrangement>Interleave</cell_paramArrangement>
+    <cell_labelScheme>Repeat</cell_labelScheme>
+    <cell_growthMode>None</cell_growthMode>
+    <cell_maxGrowthCnt>1</cell_maxGrowthCnt>
+    <cell_minGrowthCnt>1</cell_minGrowthCnt>
+    <cell_ipGrowthPins>0</cell_ipGrowthPins>
+    <cell_opGrowthPins>0</cell_opGrowthPins>
+    <cell_enable2dGrowth>False</cell_enable2dGrowth>
+    <cell_max2dGrowthCnt>1</cell_max2dGrowthCnt>
+    <cell_min2dGrowthCnt>1</cell_min2dGrowthCnt>
+    <cell_ip2dGrowthPins>0</cell_ip2dGrowthPins>
+    <cell_op2dGrowthPins>0</cell_op2dGrowthPins>
+    <cell_aiprodname>ASD_SP_v1_0</cell_aiprodname>
+    <cell_aidescription>ASD_SP_v1_0</cell_aidescription>
+    <cell_aiversion>1.0.0.0</cell_aiversion>
+    <cell_aicopyright>RL</cell_aicopyright>
+    <cell_ainumcompver>1</cell_ainumcompver>
+    <cell_aicompver>0.0.0.0</cell_aicompver>
+    <cell_usereferencedui>False</cell_usereferencedui>
+    <cell_referenceduidll />
+  </CellSettings>
+  <GUI>
+  <Object type="System.Windows.Forms.UserControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="CustomDesignerControl_1332482702" children="Controls">
+    <Object type="System.Windows.Forms.TabControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="tabControl1" children="Controls">
+      <Object type="System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="tabPage1_0" children="Controls">
+        <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox2" children="Controls">
+          <Property name="Value">10</Property>
+          <Property name="ShowAsRatio">False</Property>
+          <Property name="Suffix" />
+          <Property name="Minimum">1</Property>
+          <Property name="Maximum">10000</Property>
+          <Property name="Decimals">1</Property>
+          <Property name="Text">10</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">98, 247</Property>
+          <Property name="Name">numericTextBox2</Property>
+          <Property name="Size">52, 20</Property>
+          <Property name="TabIndex">338</Property>
+        </Object>
+        <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label12" children="Controls">
+          <Property name="Text">Mute Slew:</Property>
+          <Property name="UseCompatibleTextRendering">True</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">24, 250</Property>
+          <Property name="Name">label12</Property>
+          <Property name="Size">70, 17</Property>
+          <Property name="TabIndex">337</Property>
+        </Object>
+        <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox0_1" children="Controls">
+          <Object type="CustomADIControls.HexTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="hexTextBox1" children="Controls">
+            <Property name="Value">0</Property>
+            <Property name="DecimalValue">0</Property>
+            <Property name="Minimum">0</Property>
+            <Property name="Maximum">7fffffff</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">155, 71</Property>
+            <Property name="Name">hexTextBox1</Property>
+            <Property name="Size">100, 20</Property>
+            <Property name="TabIndex">308</Property>
+          </Object>
+          <Object type="System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="checkBox1" children="Controls">
+            <Property name="Text">Enable</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="UseVisualStyleBackColor">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">36, 20</Property>
+            <Property name="Name">checkBox1</Property>
+            <Property name="Size">67, 24</Property>
+            <Property name="TabIndex">307</Property>
+          </Object>
+          <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox0_2" children="Controls">
+            <Property name="Value">100</Property>
+            <Property name="ShowAsRatio">False</Property>
+            <Property name="Suffix" />
+            <Property name="Minimum">512</Property>
+            <Property name="Maximum">9600000</Property>
+            <Property name="Decimals">0</Property>
+            <Property name="Text">512</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">26, 71</Property>
+            <Property name="Name">numericTextBox0_2</Property>
+            <Property name="Size">100, 20</Property>
+            <Property name="TabIndex">304</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label0_4" children="Controls">
+            <Property name="Text">Length(Bytes):</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">26, 54</Property>
+            <Property name="Name">label0_4</Property>
+            <Property name="Size">100, 14</Property>
+            <Property name="TabIndex">300</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label0_5" children="Controls">
+            <Property name="Text">Address(Hex):</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">155, 54</Property>
+            <Property name="Name">label0_5</Property>
+            <Property name="Size">95, 14</Property>
+            <Property name="TabIndex">301</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label0_2" children="Controls">
+            <Property name="Text">Gain(dB):</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">131, 25</Property>
+            <Property name="Name">label0_2</Property>
+            <Property name="Size">58, 15</Property>
+            <Property name="TabIndex">289</Property>
+          </Object>
+          <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText0_1" children="Controls">
+            <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+            <Property name="SetTextBoxColor">Info</Property>
+            <Property name="SetArrowDirection">updown</Property>
+            <Property name="SetMin">-100</Property>
+            <Property name="SetMax">100</Property>
+            <Property name="SetSpeed">1</Property>
+            <Property name="Increment">0.1</Property>
+            <Property name="Decimals">2</Property>
+            <Property name="CurrentValue">0</Property>
+            <Property name="SetInitialValue">0</Property>
+            <Property name="SetButtonColor">CornflowerBlue</Property>
+            <Property name="SetSelectColor">Lime</Property>
+            <Property name="ButtonPosition">left</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="ForeColor">Gray</Property>
+            <Property name="Location">195, 20</Property>
+            <Property name="Name">mySpinText0_1</Property>
+            <Property name="Size">60, 20</Property>
+            <Property name="TabIndex">306</Property>
+          </Object>
+          <Property name="TabStop">False</Property>
+          <Property name="Text">WavPlayer Config</Property>
+          <Property name="UseCompatibleTextRendering">True</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">18, 11</Property>
+          <Property name="Name">groupBox0_1</Property>
+          <Property name="Size">294, 105</Property>
+          <Property name="TabIndex">335</Property>
+        </Object>
+        <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox0_2" children="Controls">
+          <Object type="System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="comboBox1" children="Controls">
+            <Property name="Items">
+              <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">VIN Sel</Item>
+              <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Speed</Item>
+              <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Throttle</Item>
+              <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">RPM</Item>
+              <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX1</Item>
+              <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX2</Item>
+            </Property>
+            <Property name="Text">VIN Sel</Property>
+            <Property name="FormattingEnabled">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">62, 27</Property>
+            <Property name="Name">comboBox1</Property>
+            <Property name="Size">70, 21</Property>
+            <Property name="TabIndex">313</Property>
+          </Object>
+          <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText0_2" children="Controls">
+            <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+            <Property name="SetTextBoxColor">Info</Property>
+            <Property name="SetArrowDirection">updown</Property>
+            <Property name="SetMin">0</Property>
+            <Property name="SetMax">999999</Property>
+            <Property name="SetSpeed">1</Property>
+            <Property name="Increment">1</Property>
+            <Property name="Decimals">10</Property>
+            <Property name="CurrentValue">0</Property>
+            <Property name="SetInitialValue">0</Property>
+            <Property name="SetButtonColor">CornflowerBlue</Property>
+            <Property name="SetSelectColor">Lime</Property>
+            <Property name="ButtonPosition">left</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="ForeColor">Gray</Property>
+            <Property name="Location">6, 74</Property>
+            <Property name="Name">mySpinText0_2</Property>
+            <Property name="Size">60, 20</Property>
+            <Property name="TabIndex">312</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label0_7" children="Controls">
+            <Property name="Text">VIN Start:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">6, 57</Property>
+            <Property name="Name">label0_7</Property>
+            <Property name="Size">54, 14</Property>
+            <Property name="TabIndex">290</Property>
+          </Object>
+          <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText0_3" children="Controls">
+            <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+            <Property name="SetTextBoxColor">Info</Property>
+            <Property name="SetArrowDirection">updown</Property>
+            <Property name="SetMin">0</Property>
+            <Property name="SetMax">999999</Property>
+            <Property name="SetSpeed">1</Property>
+            <Property name="Increment">1</Property>
+            <Property name="Decimals">10</Property>
+            <Property name="CurrentValue">0</Property>
+            <Property name="SetInitialValue">0</Property>
+            <Property name="SetButtonColor">CornflowerBlue</Property>
+            <Property name="SetSelectColor">Lime</Property>
+            <Property name="ButtonPosition">left</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="ForeColor">Gray</Property>
+            <Property name="Location">72, 74</Property>
+            <Property name="Name">mySpinText0_3</Property>
+            <Property name="Size">60, 20</Property>
+            <Property name="TabIndex">310</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label0_8" children="Controls">
+            <Property name="Text">VIN End:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">72, 57</Property>
+            <Property name="Name">label0_8</Property>
+            <Property name="Size">51, 14</Property>
+            <Property name="TabIndex">293</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label0_6" children="Controls">
+            <Property name="Text">VIN:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">6, 30</Property>
+            <Property name="Name">label0_6</Property>
+            <Property name="Size">30, 18</Property>
+            <Property name="TabIndex">305</Property>
+          </Object>
+          <Property name="TabStop">False</Property>
+          <Property name="Text">VIN Config</Property>
+          <Property name="UseCompatibleTextRendering">True</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">18, 122</Property>
+          <Property name="Name">groupBox0_2</Property>
+          <Property name="Size">143, 109</Property>
+          <Property name="TabIndex">332</Property>
+        </Object>
+        <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox0_4" children="Controls">
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label0_11" children="Controls">
+            <Property name="Text">Pitch Pts:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">6, 27</Property>
+            <Property name="Name">label0_11</Property>
+            <Property name="Size">60, 14</Property>
+            <Property name="TabIndex">322</Property>
+          </Object>
+          <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText4" children="Controls">
+            <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+            <Property name="SetTextBoxColor">Info</Property>
+            <Property name="SetArrowDirection">updown</Property>
+            <Property name="SetMin">2</Property>
+            <Property name="SetMax">10</Property>
+            <Property name="SetSpeed">1</Property>
+            <Property name="Increment">1</Property>
+            <Property name="Decimals">10</Property>
+            <Property name="CurrentValue">2</Property>
+            <Property name="SetInitialValue">2</Property>
+            <Property name="SetButtonColor">CornflowerBlue</Property>
+            <Property name="SetSelectColor">Lime</Property>
+            <Property name="ButtonPosition">left</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="ForeColor">Gray</Property>
+            <Property name="Location">6, 51</Property>
+            <Property name="Name">mySpinText4</Property>
+            <Property name="Size">60, 20</Property>
+            <Property name="TabIndex">309</Property>
+          </Object>
+          <Object type="CustomADIControls.Compressor.MyLookUpTableCTRL, SharcPubLib, Version=3.9.0.91, Culture=neutral, PublicKeyToken=null" name="myLookUpTableCTRL16" children="Controls">
+            <Property name="ButtonText">Table</Property>
+            <Property name="SizeBoxPosition">0, 0</Property>
+            <Property name="ButtonPosition">12, 23</Property>
+            <Property name="ModifySize">False</Property>
+            <Property name="ButtonAutoSize">False</Property>
+            <Property name="SpinTextMax">800</Property>
+            <Property name="ButtonSize">48, 16</Property>
+            <Property name="DB_Enabled">True</Property>
+            <Property name="Values">
+              <Binary>AAEAAAD/////AQAAAAAAAAAPAQAAACgAAAAGAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8L</Binary>
+            </Property>
+            <Property name="NumValues">40</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Font">Microsoft Sans Serif, 11px</Property>
+            <Property name="ForeColor">ControlDark</Property>
+            <Property name="Location">75, 51</Property>
+            <Property name="Name">myLookUpTableCTRL16</Property>
+            <Property name="Size">64, 42</Property>
+            <Property name="TabIndex">315</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label0_12" children="Controls">
+            <Property name="Text">Pitch Tab:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">75, 27</Property>
+            <Property name="Name">label0_12</Property>
+            <Property name="Size">60, 14</Property>
+            <Property name="TabIndex">294</Property>
+          </Object>
+          <Property name="TabStop">False</Property>
+          <Property name="Text">Pitch Table Config</Property>
+          <Property name="UseCompatibleTextRendering">True</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">167, 122</Property>
+          <Property name="Name">groupBox0_4</Property>
+          <Property name="Size">145, 109</Property>
+          <Property name="TabIndex">331</Property>
+        </Object>
+        <Property name="BackColor">White</Property>
+        <Property name="Location">4, 22</Property>
+        <Property name="TabIndex">13</Property>
+        <Property name="Text">WP</Property>
+        <Property name="DataBindings">
+          <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+        </Property>
+        <Property name="Name">tabPage1_0</Property>
+        <Property name="Size">327, 326</Property>
+        <Property name="Padding">3, 3, 3, 3</Property>
+      </Object>
+      <Object type="System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="tabPage1_7" children="Controls">
+        <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox3" children="Controls">
+          <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText1" children="Controls">
+            <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+            <Property name="SetTextBoxColor">Info</Property>
+            <Property name="SetArrowDirection">updown</Property>
+            <Property name="SetMin">-100</Property>
+            <Property name="SetMax">100</Property>
+            <Property name="SetSpeed">1</Property>
+            <Property name="Increment">0.1</Property>
+            <Property name="Decimals">2</Property>
+            <Property name="CurrentValue">0</Property>
+            <Property name="SetInitialValue">0</Property>
+            <Property name="SetButtonColor">CornflowerBlue</Property>
+            <Property name="SetSelectColor">Lime</Property>
+            <Property name="ButtonPosition">left</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="ForeColor">Gray</Property>
+            <Property name="Location">21, 13</Property>
+            <Property name="Name">mySpinText1</Property>
+            <Property name="Size">60, 20</Property>
+            <Property name="TabIndex">311</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label4" children="Controls">
+            <Property name="Text">dB</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">253, 16</Property>
+            <Property name="Name">label4</Property>
+            <Property name="Size">21, 13</Property>
+            <Property name="TabIndex">315</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label28" children="Controls">
+            <Property name="Text">D:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">6, 16</Property>
+            <Property name="Name">label28</Property>
+            <Property name="Size">20, 15</Property>
+            <Property name="TabIndex">308</Property>
+          </Object>
+          <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText3" children="Controls">
+            <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+            <Property name="SetTextBoxColor">Info</Property>
+            <Property name="SetArrowDirection">updown</Property>
+            <Property name="SetMin">-100</Property>
+            <Property name="SetMax">100</Property>
+            <Property name="SetSpeed">1</Property>
+            <Property name="Increment">0.1</Property>
+            <Property name="Decimals">2</Property>
+            <Property name="CurrentValue">0</Property>
+            <Property name="SetInitialValue">0</Property>
+            <Property name="SetButtonColor">CornflowerBlue</Property>
+            <Property name="SetSelectColor">Lime</Property>
+            <Property name="ButtonPosition">left</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="ForeColor">Gray</Property>
+            <Property name="Location">187, 13</Property>
+            <Property name="Name">mySpinText3</Property>
+            <Property name="Size">60, 20</Property>
+            <Property name="TabIndex">314</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label29" children="Controls">
+            <Property name="Text">N:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">172, 16</Property>
+            <Property name="Name">label29</Property>
+            <Property name="Size">21, 13</Property>
+            <Property name="TabIndex">310</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label1" children="Controls">
+            <Property name="Text">R:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">87, 16</Property>
+            <Property name="Name">label1</Property>
+            <Property name="Size">19, 15</Property>
+            <Property name="TabIndex">313</Property>
+          </Object>
+          <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText2" children="Controls">
+            <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+            <Property name="SetTextBoxColor">Info</Property>
+            <Property name="SetArrowDirection">updown</Property>
+            <Property name="SetMin">-100</Property>
+            <Property name="SetMax">100</Property>
+            <Property name="SetSpeed">1</Property>
+            <Property name="Increment">0.1</Property>
+            <Property name="Decimals">2</Property>
+            <Property name="CurrentValue">0</Property>
+            <Property name="SetInitialValue">0</Property>
+            <Property name="SetButtonColor">CornflowerBlue</Property>
+            <Property name="SetSelectColor">Lime</Property>
+            <Property name="ButtonPosition">left</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="ForeColor">Gray</Property>
+            <Property name="Location">106, 13</Property>
+            <Property name="Name">mySpinText2</Property>
+            <Property name="Size">60, 20</Property>
+            <Property name="TabIndex">312</Property>
+          </Object>
+          <Property name="TabStop">False</Property>
+          <Property name="Text">Gear Gain Config</Property>
+          <Property name="UseCompatibleTextRendering">True</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">6, 270</Property>
+          <Property name="Name">groupBox3</Property>
+          <Property name="Size">311, 41</Property>
+          <Property name="TabIndex">316</Property>
+        </Object>
+        <Object type="System.Windows.Forms.TabControl, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="tabControl2" children="Controls">
+          <Object type="System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="tabPage1" children="Controls">
+            <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox1" children="Controls">
+              <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox4" children="Controls">
+                <Property name="Value">10</Property>
+                <Property name="ShowAsRatio">False</Property>
+                <Property name="Suffix" />
+                <Property name="Minimum">1</Property>
+                <Property name="Maximum">9999</Property>
+                <Property name="Decimals">1</Property>
+                <Property name="Text">10</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 79</Property>
+                <Property name="Name">numericTextBox4</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">317</Property>
+              </Object>
+              <Object type="CustomADIControls.Compressor.MyLookUpTableCTRL, SharcPubLib, Version=3.9.0.91, Culture=neutral, PublicKeyToken=null" name="myLookUpTableCTRL1" children="Controls">
+                <Property name="ButtonText">Table</Property>
+                <Property name="SizeBoxPosition">0, 0</Property>
+                <Property name="ButtonPosition">12, 23</Property>
+                <Property name="ModifySize">False</Property>
+                <Property name="ButtonAutoSize">False</Property>
+                <Property name="SpinTextMax">800</Property>
+                <Property name="ButtonSize">48, 16</Property>
+                <Property name="DB_Enabled">True</Property>
+                <Property name="Values">
+                  <Binary>AAEAAAD/////AQAAAAAAAAAPAQAAACgAAAAGAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8L</Binary>
+                </Property>
+                <Property name="NumValues">40</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Font">Microsoft Sans Serif, 11px</Property>
+                <Property name="ForeColor">ControlDark</Property>
+                <Property name="Location">167, 57</Property>
+                <Property name="Name">myLookUpTableCTRL1</Property>
+                <Property name="Size">64, 42</Property>
+                <Property name="TabIndex">123</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label5" children="Controls">
+                <Property name="Text">N Slew:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 62</Property>
+                <Property name="Name">label5</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">316</Property>
+              </Object>
+              <Object type="System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="checkBox3" children="Controls">
+                <Property name="Text">Enable</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="UseVisualStyleBackColor">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 29</Property>
+                <Property name="Name">checkBox3</Property>
+                <Property name="Size">60, 24</Property>
+                <Property name="TabIndex">315</Property>
+              </Object>
+              <Object type="System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="comboBox3" children="Controls">
+                <Property name="Items">
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">VIN Sel</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Speed</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Throttle</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">RPM</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX1</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX2</Item>
+                </Property>
+                <Property name="Text">VIN Sel</Property>
+                <Property name="FormattingEnabled">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 32</Property>
+                <Property name="Name">comboBox3</Property>
+                <Property name="Size">70, 21</Property>
+                <Property name="TabIndex">314</Property>
+              </Object>
+              <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox5" children="Controls">
+                <Property name="Value">10</Property>
+                <Property name="ShowAsRatio">False</Property>
+                <Property name="Suffix" />
+                <Property name="Minimum">1</Property>
+                <Property name="Maximum">9999</Property>
+                <Property name="Decimals">1</Property>
+                <Property name="Text">10</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 79</Property>
+                <Property name="Name">numericTextBox5</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">223</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label6" children="Controls">
+                <Property name="Text">P Slew:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 62</Property>
+                <Property name="Name">label6</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">221</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label7" children="Controls">
+                <Property name="Text">VIN Select:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 16</Property>
+                <Property name="Name">label7</Property>
+                <Property name="Size">65, 14</Property>
+                <Property name="TabIndex">5</Property>
+              </Object>
+              <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText5" children="Controls">
+                <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+                <Property name="SetTextBoxColor">Info</Property>
+                <Property name="SetArrowDirection">updown</Property>
+                <Property name="SetMin">2</Property>
+                <Property name="SetMax">20</Property>
+                <Property name="SetSpeed">1</Property>
+                <Property name="Increment">1</Property>
+                <Property name="Decimals">0</Property>
+                <Property name="CurrentValue">2</Property>
+                <Property name="SetInitialValue">2</Property>
+                <Property name="SetButtonColor">CornflowerBlue</Property>
+                <Property name="SetSelectColor">Lime</Property>
+                <Property name="ButtonPosition">left</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="ForeColor">Gray</Property>
+                <Property name="Location">167, 32</Property>
+                <Property name="Name">mySpinText5</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">218</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label8" children="Controls">
+                <Property name="Text">Gain Pts:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">167, 15</Property>
+                <Property name="Name">label8</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">7</Property>
+              </Object>
+              <Property name="TabStop">False</Property>
+              <Property name="Text">Gain 1 Config</Property>
+              <Property name="UseCompatibleTextRendering">True</Property>
+              <Property name="DataBindings">
+                <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+              </Property>
+              <Property name="Location">6, 116</Property>
+              <Property name="Name">groupBox1</Property>
+              <Property name="Size">292, 107</Property>
+              <Property name="TabIndex">318</Property>
+            </Object>
+            <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox7_1" children="Controls">
+              <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox1" children="Controls">
+                <Property name="Value">10</Property>
+                <Property name="ShowAsRatio">False</Property>
+                <Property name="Suffix" />
+                <Property name="Minimum">1</Property>
+                <Property name="Maximum">9999</Property>
+                <Property name="Decimals">1</Property>
+                <Property name="Text">10</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 79</Property>
+                <Property name="Name">numericTextBox1</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">317</Property>
+              </Object>
+              <Object type="CustomADIControls.Compressor.MyLookUpTableCTRL, SharcPubLib, Version=3.9.0.91, Culture=neutral, PublicKeyToken=null" name="myLookUpTableCTRL13" children="Controls">
+                <Property name="ButtonText">Table</Property>
+                <Property name="SizeBoxPosition">0, 0</Property>
+                <Property name="ButtonPosition">12, 23</Property>
+                <Property name="ModifySize">False</Property>
+                <Property name="ButtonAutoSize">False</Property>
+                <Property name="SpinTextMax">800</Property>
+                <Property name="ButtonSize">48, 16</Property>
+                <Property name="DB_Enabled">True</Property>
+                <Property name="Values">
+                  <Binary>AAEAAAD/////AQAAAAAAAAAPAQAAACgAAAAGAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8L</Binary>
+                </Property>
+                <Property name="NumValues">40</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Font">Microsoft Sans Serif, 11px</Property>
+                <Property name="ForeColor">ControlDark</Property>
+                <Property name="Location">167, 57</Property>
+                <Property name="Name">myLookUpTableCTRL13</Property>
+                <Property name="Size">64, 42</Property>
+                <Property name="TabIndex">123</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label2" children="Controls">
+                <Property name="Text">N Slew:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 62</Property>
+                <Property name="Name">label2</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">316</Property>
+              </Object>
+              <Object type="System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="checkBox2" children="Controls">
+                <Property name="Text">Enable</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="UseVisualStyleBackColor">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 29</Property>
+                <Property name="Name">checkBox2</Property>
+                <Property name="Size">60, 24</Property>
+                <Property name="TabIndex">315</Property>
+              </Object>
+              <Object type="System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="comboBox2" children="Controls">
+                <Property name="Items">
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">VIN Sel</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Speed</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Throttle</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">RPM</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX1</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX2</Item>
+                </Property>
+                <Property name="Text">VIN Sel</Property>
+                <Property name="FormattingEnabled">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 32</Property>
+                <Property name="Name">comboBox2</Property>
+                <Property name="Size">70, 21</Property>
+                <Property name="TabIndex">314</Property>
+              </Object>
+              <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox3" children="Controls">
+                <Property name="Value">10</Property>
+                <Property name="ShowAsRatio">False</Property>
+                <Property name="Suffix" />
+                <Property name="Minimum">1</Property>
+                <Property name="Maximum">9999</Property>
+                <Property name="Decimals">1</Property>
+                <Property name="Text">10</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 79</Property>
+                <Property name="Name">numericTextBox3</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">223</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label3" children="Controls">
+                <Property name="Text">P Slew:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 62</Property>
+                <Property name="Name">label3</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">221</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label24" children="Controls">
+                <Property name="Text">VIN Select:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 16</Property>
+                <Property name="Name">label24</Property>
+                <Property name="Size">65, 14</Property>
+                <Property name="TabIndex">5</Property>
+              </Object>
+              <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText69" children="Controls">
+                <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+                <Property name="SetTextBoxColor">Info</Property>
+                <Property name="SetArrowDirection">updown</Property>
+                <Property name="SetMin">2</Property>
+                <Property name="SetMax">20</Property>
+                <Property name="SetSpeed">1</Property>
+                <Property name="Increment">1</Property>
+                <Property name="Decimals">0</Property>
+                <Property name="CurrentValue">2</Property>
+                <Property name="SetInitialValue">2</Property>
+                <Property name="SetButtonColor">CornflowerBlue</Property>
+                <Property name="SetSelectColor">Lime</Property>
+                <Property name="ButtonPosition">left</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="ForeColor">Gray</Property>
+                <Property name="Location">167, 32</Property>
+                <Property name="Name">mySpinText69</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">218</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label25" children="Controls">
+                <Property name="Text">Gain Pts:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">167, 15</Property>
+                <Property name="Name">label25</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">7</Property>
+              </Object>
+              <Property name="TabStop">False</Property>
+              <Property name="Text">Gain 0 Config</Property>
+              <Property name="UseCompatibleTextRendering">True</Property>
+              <Property name="DataBindings">
+                <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+              </Property>
+              <Property name="Location">6, 3</Property>
+              <Property name="Name">groupBox7_1</Property>
+              <Property name="Size">292, 107</Property>
+              <Property name="TabIndex">219</Property>
+            </Object>
+            <Property name="UseVisualStyleBackColor">True</Property>
+            <Property name="Location">4, 22</Property>
+            <Property name="TabIndex">0</Property>
+            <Property name="Text">Gain_0_1</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Name">tabPage1</Property>
+            <Property name="Size">307, 232</Property>
+            <Property name="Padding">3, 3, 3, 3</Property>
+          </Object>
+          <Object type="System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="tabPage2" children="Controls">
+            <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox2" children="Controls">
+              <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox6" children="Controls">
+                <Property name="Value">10</Property>
+                <Property name="ShowAsRatio">False</Property>
+                <Property name="Suffix" />
+                <Property name="Minimum">1</Property>
+                <Property name="Maximum">9999</Property>
+                <Property name="Decimals">1</Property>
+                <Property name="Text">10</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 79</Property>
+                <Property name="Name">numericTextBox6</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">317</Property>
+              </Object>
+              <Object type="CustomADIControls.Compressor.MyLookUpTableCTRL, SharcPubLib, Version=3.9.0.91, Culture=neutral, PublicKeyToken=null" name="myLookUpTableCTRL2" children="Controls">
+                <Property name="ButtonText">Table</Property>
+                <Property name="SizeBoxPosition">0, 0</Property>
+                <Property name="ButtonPosition">12, 23</Property>
+                <Property name="ModifySize">False</Property>
+                <Property name="ButtonAutoSize">False</Property>
+                <Property name="SpinTextMax">800</Property>
+                <Property name="ButtonSize">48, 16</Property>
+                <Property name="DB_Enabled">True</Property>
+                <Property name="Values">
+                  <Binary>AAEAAAD/////AQAAAAAAAAAPAQAAACgAAAAGAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8L</Binary>
+                </Property>
+                <Property name="NumValues">40</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Font">Microsoft Sans Serif, 11px</Property>
+                <Property name="ForeColor">ControlDark</Property>
+                <Property name="Location">167, 57</Property>
+                <Property name="Name">myLookUpTableCTRL2</Property>
+                <Property name="Size">64, 42</Property>
+                <Property name="TabIndex">123</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label9" children="Controls">
+                <Property name="Text">N Slew:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 62</Property>
+                <Property name="Name">label9</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">316</Property>
+              </Object>
+              <Object type="System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="checkBox4" children="Controls">
+                <Property name="Text">Enable</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="UseVisualStyleBackColor">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 29</Property>
+                <Property name="Name">checkBox4</Property>
+                <Property name="Size">60, 24</Property>
+                <Property name="TabIndex">315</Property>
+              </Object>
+              <Object type="System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="comboBox4" children="Controls">
+                <Property name="Items">
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">VIN Sel</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Speed</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Throttle</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">RPM</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX1</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX2</Item>
+                </Property>
+                <Property name="Text">VIN Sel</Property>
+                <Property name="FormattingEnabled">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 32</Property>
+                <Property name="Name">comboBox4</Property>
+                <Property name="Size">70, 21</Property>
+                <Property name="TabIndex">314</Property>
+              </Object>
+              <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox7" children="Controls">
+                <Property name="Value">10</Property>
+                <Property name="ShowAsRatio">False</Property>
+                <Property name="Suffix" />
+                <Property name="Minimum">1</Property>
+                <Property name="Maximum">9999</Property>
+                <Property name="Decimals">1</Property>
+                <Property name="Text">10</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 79</Property>
+                <Property name="Name">numericTextBox7</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">223</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label10" children="Controls">
+                <Property name="Text">P Slew:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 62</Property>
+                <Property name="Name">label10</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">221</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label11" children="Controls">
+                <Property name="Text">VIN Select:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 16</Property>
+                <Property name="Name">label11</Property>
+                <Property name="Size">65, 14</Property>
+                <Property name="TabIndex">5</Property>
+              </Object>
+              <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText6" children="Controls">
+                <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+                <Property name="SetTextBoxColor">Info</Property>
+                <Property name="SetArrowDirection">updown</Property>
+                <Property name="SetMin">2</Property>
+                <Property name="SetMax">20</Property>
+                <Property name="SetSpeed">1</Property>
+                <Property name="Increment">1</Property>
+                <Property name="Decimals">0</Property>
+                <Property name="CurrentValue">2</Property>
+                <Property name="SetInitialValue">2</Property>
+                <Property name="SetButtonColor">CornflowerBlue</Property>
+                <Property name="SetSelectColor">Lime</Property>
+                <Property name="ButtonPosition">left</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="ForeColor">Gray</Property>
+                <Property name="Location">167, 32</Property>
+                <Property name="Name">mySpinText6</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">218</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label13" children="Controls">
+                <Property name="Text">Gain Pts:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">167, 15</Property>
+                <Property name="Name">label13</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">7</Property>
+              </Object>
+              <Property name="TabStop">False</Property>
+              <Property name="Text">Gain 3 Config</Property>
+              <Property name="UseCompatibleTextRendering">True</Property>
+              <Property name="DataBindings">
+                <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+              </Property>
+              <Property name="Location">6, 116</Property>
+              <Property name="Name">groupBox2</Property>
+              <Property name="Size">292, 107</Property>
+              <Property name="TabIndex">320</Property>
+            </Object>
+            <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox4" children="Controls">
+              <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox8" children="Controls">
+                <Property name="Value">10</Property>
+                <Property name="ShowAsRatio">False</Property>
+                <Property name="Suffix" />
+                <Property name="Minimum">1</Property>
+                <Property name="Maximum">9999</Property>
+                <Property name="Decimals">1</Property>
+                <Property name="Text">10</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 79</Property>
+                <Property name="Name">numericTextBox8</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">317</Property>
+              </Object>
+              <Object type="CustomADIControls.Compressor.MyLookUpTableCTRL, SharcPubLib, Version=3.9.0.91, Culture=neutral, PublicKeyToken=null" name="myLookUpTableCTRL3" children="Controls">
+                <Property name="ButtonText">Table</Property>
+                <Property name="SizeBoxPosition">0, 0</Property>
+                <Property name="ButtonPosition">12, 23</Property>
+                <Property name="ModifySize">False</Property>
+                <Property name="ButtonAutoSize">False</Property>
+                <Property name="SpinTextMax">800</Property>
+                <Property name="ButtonSize">48, 16</Property>
+                <Property name="DB_Enabled">True</Property>
+                <Property name="Values">
+                  <Binary>AAEAAAD/////AQAAAAAAAAAPAQAAACgAAAAGAAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8AAAAAAADwPwAAAAAAAPA/AAAAAAAA8D8L</Binary>
+                </Property>
+                <Property name="NumValues">40</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Font">Microsoft Sans Serif, 11px</Property>
+                <Property name="ForeColor">ControlDark</Property>
+                <Property name="Location">167, 57</Property>
+                <Property name="Name">myLookUpTableCTRL3</Property>
+                <Property name="Size">64, 42</Property>
+                <Property name="TabIndex">123</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label14" children="Controls">
+                <Property name="Text">N Slew:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 62</Property>
+                <Property name="Name">label14</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">316</Property>
+              </Object>
+              <Object type="System.Windows.Forms.CheckBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="checkBox5" children="Controls">
+                <Property name="Text">Enable</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="UseVisualStyleBackColor">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 29</Property>
+                <Property name="Name">checkBox5</Property>
+                <Property name="Size">60, 24</Property>
+                <Property name="TabIndex">315</Property>
+              </Object>
+              <Object type="System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="comboBox5" children="Controls">
+                <Property name="Items">
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">VIN Sel</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Speed</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">Throttle</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">RPM</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX1</Item>
+                  <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">AUX2</Item>
+                </Property>
+                <Property name="Text">VIN Sel</Property>
+                <Property name="FormattingEnabled">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 32</Property>
+                <Property name="Name">comboBox5</Property>
+                <Property name="Size">70, 21</Property>
+                <Property name="TabIndex">314</Property>
+              </Object>
+              <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox9" children="Controls">
+                <Property name="Value">10</Property>
+                <Property name="ShowAsRatio">False</Property>
+                <Property name="Suffix" />
+                <Property name="Minimum">1</Property>
+                <Property name="Maximum">9999</Property>
+                <Property name="Decimals">1</Property>
+                <Property name="Text">10</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 79</Property>
+                <Property name="Name">numericTextBox9</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">223</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label15" children="Controls">
+                <Property name="Text">P Slew:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">9, 62</Property>
+                <Property name="Name">label15</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">221</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label18" children="Controls">
+                <Property name="Text">VIN Select:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">84, 16</Property>
+                <Property name="Name">label18</Property>
+                <Property name="Size">65, 14</Property>
+                <Property name="TabIndex">5</Property>
+              </Object>
+              <Object type="CustomADIControls.MySpinText, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="mySpinText7" children="Controls">
+                <Property name="TextBoxFont">Microsoft Sans Serif, 6.75pt</Property>
+                <Property name="SetTextBoxColor">Info</Property>
+                <Property name="SetArrowDirection">updown</Property>
+                <Property name="SetMin">2</Property>
+                <Property name="SetMax">20</Property>
+                <Property name="SetSpeed">1</Property>
+                <Property name="Increment">1</Property>
+                <Property name="Decimals">0</Property>
+                <Property name="CurrentValue">2</Property>
+                <Property name="SetInitialValue">2</Property>
+                <Property name="SetButtonColor">CornflowerBlue</Property>
+                <Property name="SetSelectColor">Lime</Property>
+                <Property name="ButtonPosition">left</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="ForeColor">Gray</Property>
+                <Property name="Location">167, 32</Property>
+                <Property name="Name">mySpinText7</Property>
+                <Property name="Size">60, 20</Property>
+                <Property name="TabIndex">218</Property>
+              </Object>
+              <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label19" children="Controls">
+                <Property name="Text">Gain Pts:</Property>
+                <Property name="UseCompatibleTextRendering">True</Property>
+                <Property name="DataBindings">
+                  <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+                </Property>
+                <Property name="Location">167, 15</Property>
+                <Property name="Name">label19</Property>
+                <Property name="Size">60, 14</Property>
+                <Property name="TabIndex">7</Property>
+              </Object>
+              <Property name="TabStop">False</Property>
+              <Property name="Text">Gain 2 Config</Property>
+              <Property name="UseCompatibleTextRendering">True</Property>
+              <Property name="DataBindings">
+                <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+              </Property>
+              <Property name="Location">6, 3</Property>
+              <Property name="Name">groupBox4</Property>
+              <Property name="Size">292, 107</Property>
+              <Property name="TabIndex">319</Property>
+            </Object>
+            <Property name="UseVisualStyleBackColor">True</Property>
+            <Property name="Location">4, 22</Property>
+            <Property name="TabIndex">1</Property>
+            <Property name="Text">Gain_2_3</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Name">tabPage2</Property>
+            <Property name="Size">307, 232</Property>
+            <Property name="Padding">3, 3, 3, 3</Property>
+          </Object>
+          <Property name="SelectedIndex">0</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">6, 6</Property>
+          <Property name="Name">tabControl2</Property>
+          <Property name="Size">315, 258</Property>
+          <Property name="TabIndex">307</Property>
+        </Object>
+        <Property name="BackColor">White</Property>
+        <Property name="Location">4, 22</Property>
+        <Property name="TabIndex">23</Property>
+        <Property name="Text">Gain</Property>
+        <Property name="DataBindings">
+          <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+        </Property>
+        <Property name="Name">tabPage1_7</Property>
+        <Property name="Size">327, 326</Property>
+        <Property name="Padding">3, 3, 3, 3</Property>
+      </Object>
+      <Object type="System.Windows.Forms.TabPage, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="tabPage1_9" children="Controls">
+        <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label20" children="Controls">
+          <Property name="Text">Samples Per Gain:</Property>
+          <Property name="UseCompatibleTextRendering">True</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">18, 97</Property>
+          <Property name="Name">label20</Property>
+          <Property name="Size">102, 14</Property>
+          <Property name="TabIndex">316</Property>
+        </Object>
+        <Object type="System.Windows.Forms.ComboBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="comboBox6" children="Controls">
+          <Property name="Items">
+            <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">SamplesPerGain</Item>
+            <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">1Sample</Item>
+            <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">4Samples</Item>
+            <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">8Samples</Item>
+            <Item type="System.String, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">16Samples</Item>
+          </Property>
+          <Property name="Text">SamplesPerGain</Property>
+          <Property name="FormattingEnabled">True</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">18, 114</Property>
+          <Property name="Name">comboBox6</Property>
+          <Property name="Size">102, 21</Property>
+          <Property name="TabIndex">315</Property>
+        </Object>
+        <Object type="System.Windows.Forms.GroupBox, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="groupBox9_2" children="Controls">
+          <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox11" children="Controls">
+            <Property name="Value">100</Property>
+            <Property name="ShowAsRatio">False</Property>
+            <Property name="Suffix" />
+            <Property name="Minimum">100</Property>
+            <Property name="Maximum">100</Property>
+            <Property name="Decimals">0</Property>
+            <Property name="BackColor">ScrollBar</Property>
+            <Property name="Text">100</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">47, 44</Property>
+            <Property name="Name">numericTextBox11</Property>
+            <Property name="Size">55, 20</Property>
+            <Property name="TabIndex">300</Property>
+          </Object>
+          <Object type="CustomADIControls.NumericTextBox, CustomControls, Version=4.6.0.1809, Culture=neutral, PublicKeyToken=null" name="numericTextBox10" children="Controls">
+            <Property name="Value">100</Property>
+            <Property name="ShowAsRatio">False</Property>
+            <Property name="Suffix" />
+            <Property name="Minimum">4097</Property>
+            <Property name="Maximum">4097</Property>
+            <Property name="Decimals">0</Property>
+            <Property name="BackColor">ScrollBar</Property>
+            <Property name="Text">4097</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">47, 18</Property>
+            <Property name="Name">numericTextBox10</Property>
+            <Property name="Size">55, 20</Property>
+            <Property name="TabIndex">299</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label16" children="Controls">
+            <Property name="Text">ID:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">6, 21</Property>
+            <Property name="Name">label16</Property>
+            <Property name="Size">20, 14</Property>
+            <Property name="TabIndex">290</Property>
+          </Object>
+          <Object type="System.Windows.Forms.Label, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" name="label17" children="Controls">
+            <Property name="Text">Ver:</Property>
+            <Property name="UseCompatibleTextRendering">True</Property>
+            <Property name="DataBindings">
+              <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+            </Property>
+            <Property name="Location">6, 47</Property>
+            <Property name="Name">label17</Property>
+            <Property name="Size">30, 14</Property>
+            <Property name="TabIndex">291</Property>
+          </Object>
+          <Property name="TabStop">False</Property>
+          <Property name="Text">Version Info:</Property>
+          <Property name="UseCompatibleTextRendering">True</Property>
+          <Property name="DataBindings">
+            <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+          </Property>
+          <Property name="Location">18, 11</Property>
+          <Property name="Name">groupBox9_2</Property>
+          <Property name="Size">129, 76</Property>
+          <Property name="TabIndex">298</Property>
+        </Object>
+        <Property name="BackColor">White</Property>
+        <Property name="Location">4, 22</Property>
+        <Property name="TabIndex">25</Property>
+        <Property name="Text">Global</Property>
+        <Property name="DataBindings">
+          <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+        </Property>
+        <Property name="Name">tabPage1_9</Property>
+        <Property name="Size">327, 326</Property>
+        <Property name="Padding">3, 3, 3, 3</Property>
+      </Object>
+      <Property name="SelectedIndex">0</Property>
+      <Property name="DataBindings">
+        <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+      </Property>
+      <Property name="Location">-1, -1</Property>
+      <Property name="Name">tabControl1</Property>
+      <Property name="Size">335, 352</Property>
+      <Property name="TabIndex">1</Property>
+    </Object>
+    <Property name="DataBindings">
+      <Property name="DefaultDataSourceUpdateMode">OnValidation</Property>
+    </Property>
+    <Property name="Name">CustomDesignerControl_1332482702</Property>
+    <Property name="Size">342, 354</Property>
+  </Object>
+</GUI>
+  <CtrlParamAssignments>
+    <ctrl_count>40</ctrl_count>
+    <numericTextBox3>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox3</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>G0_PSlew</_rtControlName>
+        <_uiDataName>numericTextBox3_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox3>
+    <mySpinText4>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText4</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>WP_Pitch_Pts</_rtControlName>
+        <_uiDataName>mySpinText4_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText4>
+    <myLookUpTableCTRL13>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>myLookUpTableCTRL13</_controlName>
+        <_controlTypeName>CustomADIControls.Compressor.MyLookUpTableCTRL</_controlTypeName>
+        <_eventName>CurveChanged</_eventName>
+        <_propertyName>Values</_propertyName>
+        <_rtControlName>G0_Tab</_rtControlName>
+        <_uiDataName>myLookUpTableCTRL13_Values</_uiDataName>
+      </AlgControlEventData>
+    </myLookUpTableCTRL13>
+    <mySpinText69>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText69</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>G0_Pts</_rtControlName>
+        <_uiDataName>mySpinText69_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText69>
+    <myLookUpTableCTRL16>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>myLookUpTableCTRL16</_controlName>
+        <_controlTypeName>CustomADIControls.Compressor.MyLookUpTableCTRL</_controlTypeName>
+        <_eventName>CurveChanged</_eventName>
+        <_propertyName>Values</_propertyName>
+        <_rtControlName>Pitch_Tab</_rtControlName>
+        <_uiDataName>myLookUpTableCTRL16_Values</_uiDataName>
+      </AlgControlEventData>
+    </myLookUpTableCTRL16>
+    <mySpinText0_1>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText0_1</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>WP_Gain</_rtControlName>
+        <_uiDataName>mySpinText0_1_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText0_1>
+    <numericTextBox0_2>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox0_2</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>WP_Len</_rtControlName>
+        <_uiDataName>numericTextBox0_2_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox0_2>
+    <mySpinText0_2>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText0_2</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>WP_VIN_Start</_rtControlName>
+        <_uiDataName>mySpinText0_2_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText0_2>
+    <mySpinText0_3>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText0_3</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>WP_VIN_End</_rtControlName>
+        <_uiDataName>mySpinText0_3_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText0_3>
+    <hexTextBox1>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>hexTextBox1</_controlName>
+        <_controlTypeName>CustomADIControls.HexTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>DecimalValue</_propertyName>
+        <_rtControlName>WP_Addr</_rtControlName>
+        <_uiDataName>hexTextBox1_Level</_uiDataName>
+      </AlgControlEventData>
+    </hexTextBox1>
+    <checkBox1>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>checkBox1</_controlName>
+        <_controlTypeName>System.Windows.Forms.CheckBox</_controlTypeName>
+        <_eventName>CheckedChanged</_eventName>
+        <_propertyName>Checked</_propertyName>
+        <_rtControlName>WP_Enable</_rtControlName>
+        <_uiDataName>checkBox1_Checked</_uiDataName>
+      </AlgControlEventData>
+    </checkBox1>
+    <comboBox1>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>comboBox1</_controlName>
+        <_controlTypeName>System.Windows.Forms.ComboBox</_controlTypeName>
+        <_eventName>SelectedIndexChanged</_eventName>
+        <_propertyName>SelectedIndex</_propertyName>
+        <_rtControlName>WP_VIN</_rtControlName>
+        <_uiDataName>comboBox1_Value</_uiDataName>
+      </AlgControlEventData>
+    </comboBox1>
+    <numericTextBox2>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox2</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>Mute_Slew</_rtControlName>
+        <_uiDataName>numericTextBox2_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox2>
+    <numericTextBox10>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox10</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>ID</_rtControlName>
+        <_uiDataName>numericTextBox10_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox10>
+    <numericTextBox11>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox11</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>VER</_rtControlName>
+        <_uiDataName>numericTextBox11_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox11>
+    <mySpinText1>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText1</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>SP_DGain</_rtControlName>
+        <_uiDataName>mySpinText1_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText1>
+    <mySpinText2>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText2</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>SP_RGain</_rtControlName>
+        <_uiDataName>mySpinText2_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText2>
+    <mySpinText3>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText3</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>SP_NGain</_rtControlName>
+        <_uiDataName>mySpinText3_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText3>
+    <checkBox2>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>checkBox2</_controlName>
+        <_controlTypeName>System.Windows.Forms.CheckBox</_controlTypeName>
+        <_eventName>CheckedChanged</_eventName>
+        <_propertyName>Checked</_propertyName>
+        <_rtControlName>G0_Enable</_rtControlName>
+        <_uiDataName>checkBox2_Checked</_uiDataName>
+      </AlgControlEventData>
+    </checkBox2>
+    <comboBox2>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>comboBox2</_controlName>
+        <_controlTypeName>System.Windows.Forms.ComboBox</_controlTypeName>
+        <_eventName>SelectedIndexChanged</_eventName>
+        <_propertyName>SelectedIndex</_propertyName>
+        <_rtControlName>G0_VIN</_rtControlName>
+        <_uiDataName>comboBox2_Value</_uiDataName>
+      </AlgControlEventData>
+    </comboBox2>
+    <numericTextBox1>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox1</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>G0_NSlew</_rtControlName>
+        <_uiDataName>numericTextBox1_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox1>
+    <checkBox3>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>checkBox3</_controlName>
+        <_controlTypeName>System.Windows.Forms.CheckBox</_controlTypeName>
+        <_eventName>CheckedChanged</_eventName>
+        <_propertyName>Checked</_propertyName>
+        <_rtControlName>G1_Enable</_rtControlName>
+        <_uiDataName>checkBox3_Checked</_uiDataName>
+      </AlgControlEventData>
+    </checkBox3>
+    <comboBox3>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>comboBox3</_controlName>
+        <_controlTypeName>System.Windows.Forms.ComboBox</_controlTypeName>
+        <_eventName>SelectedIndexChanged</_eventName>
+        <_propertyName>SelectedIndex</_propertyName>
+        <_rtControlName>G1_VIN</_rtControlName>
+        <_uiDataName>comboBox3_Value</_uiDataName>
+      </AlgControlEventData>
+    </comboBox3>
+    <mySpinText5>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText5</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>G1_Pts</_rtControlName>
+        <_uiDataName>mySpinText5_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText5>
+    <numericTextBox5>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox5</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>G1_PSlew</_rtControlName>
+        <_uiDataName>numericTextBox5_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox5>
+    <numericTextBox4>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox4</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>G1_NSlew</_rtControlName>
+        <_uiDataName>numericTextBox4_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox4>
+    <myLookUpTableCTRL1>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>myLookUpTableCTRL1</_controlName>
+        <_controlTypeName>CustomADIControls.Compressor.MyLookUpTableCTRL</_controlTypeName>
+        <_eventName>CurveChanged</_eventName>
+        <_propertyName>Values</_propertyName>
+        <_rtControlName>G1_Tab</_rtControlName>
+        <_uiDataName>myLookUpTableCTRL1_Values</_uiDataName>
+      </AlgControlEventData>
+    </myLookUpTableCTRL1>
+    <checkBox5>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>checkBox5</_controlName>
+        <_controlTypeName>System.Windows.Forms.CheckBox</_controlTypeName>
+        <_eventName>CheckedChanged</_eventName>
+        <_propertyName>Checked</_propertyName>
+        <_rtControlName>G2_Enable</_rtControlName>
+        <_uiDataName>checkBox5_Checked</_uiDataName>
+      </AlgControlEventData>
+    </checkBox5>
+    <comboBox5>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>comboBox5</_controlName>
+        <_controlTypeName>System.Windows.Forms.ComboBox</_controlTypeName>
+        <_eventName>SelectedIndexChanged</_eventName>
+        <_propertyName>SelectedIndex</_propertyName>
+        <_rtControlName>G2_VIN</_rtControlName>
+        <_uiDataName>comboBox5_Value</_uiDataName>
+      </AlgControlEventData>
+    </comboBox5>
+    <mySpinText7>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText7</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>G2_Pts</_rtControlName>
+        <_uiDataName>mySpinText7_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText7>
+    <numericTextBox9>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox9</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>G2_PSlew</_rtControlName>
+        <_uiDataName>numericTextBox9_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox9>
+    <numericTextBox8>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox8</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>G2_NSlew</_rtControlName>
+        <_uiDataName>numericTextBox8_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox8>
+    <myLookUpTableCTRL3>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>myLookUpTableCTRL3</_controlName>
+        <_controlTypeName>CustomADIControls.Compressor.MyLookUpTableCTRL</_controlTypeName>
+        <_eventName>CurveChanged</_eventName>
+        <_propertyName>Values</_propertyName>
+        <_rtControlName>G2_Tab</_rtControlName>
+        <_uiDataName>myLookUpTableCTRL3_Values</_uiDataName>
+      </AlgControlEventData>
+    </myLookUpTableCTRL3>
+    <checkBox4>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>checkBox4</_controlName>
+        <_controlTypeName>System.Windows.Forms.CheckBox</_controlTypeName>
+        <_eventName>CheckedChanged</_eventName>
+        <_propertyName>Checked</_propertyName>
+        <_rtControlName>G3_Enable</_rtControlName>
+        <_uiDataName>checkBox4_Checked</_uiDataName>
+      </AlgControlEventData>
+    </checkBox4>
+    <comboBox4>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>comboBox4</_controlName>
+        <_controlTypeName>System.Windows.Forms.ComboBox</_controlTypeName>
+        <_eventName>SelectedIndexChanged</_eventName>
+        <_propertyName>SelectedIndex</_propertyName>
+        <_rtControlName>G3_VIN</_rtControlName>
+        <_uiDataName>comboBox4_Value</_uiDataName>
+      </AlgControlEventData>
+    </comboBox4>
+    <mySpinText6>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>mySpinText6</_controlName>
+        <_controlTypeName>CustomADIControls.MySpinText</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>CurrentValue</_propertyName>
+        <_rtControlName>G3_Pts</_rtControlName>
+        <_uiDataName>mySpinText6_Level</_uiDataName>
+      </AlgControlEventData>
+    </mySpinText6>
+    <numericTextBox7>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox7</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>G3_PSlew</_rtControlName>
+        <_uiDataName>numericTextBox7_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox7>
+    <numericTextBox6>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>numericTextBox6</_controlName>
+        <_controlTypeName>CustomADIControls.NumericTextBox</_controlTypeName>
+        <_eventName>ValueChanged</_eventName>
+        <_propertyName>Value</_propertyName>
+        <_rtControlName>G3_NSlew</_rtControlName>
+        <_uiDataName>numericTextBox6_Level</_uiDataName>
+      </AlgControlEventData>
+    </numericTextBox6>
+    <myLookUpTableCTRL2>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>myLookUpTableCTRL2</_controlName>
+        <_controlTypeName>CustomADIControls.Compressor.MyLookUpTableCTRL</_controlTypeName>
+        <_eventName>CurveChanged</_eventName>
+        <_propertyName>Values</_propertyName>
+        <_rtControlName>G3_Tab</_rtControlName>
+        <_uiDataName>myLookUpTableCTRL2_Values</_uiDataName>
+      </AlgControlEventData>
+    </myLookUpTableCTRL2>
+    <comboBox6>
+      <event_count>1</event_count>
+      <AlgControlEventData>
+        <_controlName>comboBox6</_controlName>
+        <_controlTypeName>System.Windows.Forms.ComboBox</_controlTypeName>
+        <_eventName>SelectedIndexChanged</_eventName>
+        <_propertyName>SelectedIndex</_propertyName>
+        <_rtControlName>SamplesPerGain</_rtControlName>
+        <_uiDataName>comboBox6_Value</_uiDataName>
+      </AlgControlEventData>
+    </comboBox6>
+  </CtrlParamAssignments>
+  <ParamControl>
+    <ParameterGridItemIndex>0</ParameterGridItemIndex>
+    <Function>WP_Enable</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>1</ParameterGridItemIndex>
+    <Function>WP_VIN_Start</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>2</ParameterGridItemIndex>
+    <Function>WP_VIN_End</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>3</ParameterGridItemIndex>
+    <Function>WP_Addr</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>4</ParameterGridItemIndex>
+    <Function>WP_Len</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>5</ParameterGridItemIndex>
+    <Function>WP_VIN</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>6</ParameterGridItemIndex>
+    <Function>WP_Gain</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>7</ParameterGridItemIndex>
+    <Function>WP_Pitch_Pts</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <TableParameterGridItemIndex>8</TableParameterGridItemIndex>
+    <Function>Pitch_Tab</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <Comment />
+    <ParameterGridItemIndex>9</ParameterGridItemIndex>
+    <Function>G0_Enable</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>10</ParameterGridItemIndex>
+    <Function>G0_Pts</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>11</ParameterGridItemIndex>
+    <Function>G0_VIN</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <TableParameterGridItemIndex>12</TableParameterGridItemIndex>
+    <Function>G0_Tab</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <Comment />
+    <ParameterGridItemIndex>13</ParameterGridItemIndex>
+    <Function>G0_PSlew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>14</ParameterGridItemIndex>
+    <Function>G0_NSlew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>15</ParameterGridItemIndex>
+    <Function>G1_Enable</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>16</ParameterGridItemIndex>
+    <Function>G1_Pts</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>17</ParameterGridItemIndex>
+    <Function>G1_VIN</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <TableParameterGridItemIndex>18</TableParameterGridItemIndex>
+    <Function>G1_Tab</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <Comment />
+    <ParameterGridItemIndex>19</ParameterGridItemIndex>
+    <Function>G1_PSlew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>20</ParameterGridItemIndex>
+    <Function>G1_NSlew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>21</ParameterGridItemIndex>
+    <Function>G2_Enable</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>22</ParameterGridItemIndex>
+    <Function>G2_Pts</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>23</ParameterGridItemIndex>
+    <Function>G2_VIN</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <TableParameterGridItemIndex>24</TableParameterGridItemIndex>
+    <Function>G2_Tab</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <Comment />
+    <ParameterGridItemIndex>25</ParameterGridItemIndex>
+    <Function>G2_PSlew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>26</ParameterGridItemIndex>
+    <Function>G2_NSlew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>27</ParameterGridItemIndex>
+    <Function>G3_Enable</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>28</ParameterGridItemIndex>
+    <Function>G3_Pts</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>29</ParameterGridItemIndex>
+    <Function>G3_VIN</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <TableParameterGridItemIndex>30</TableParameterGridItemIndex>
+    <Function>G3_Tab</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <Comment />
+    <ParameterGridItemIndex>31</ParameterGridItemIndex>
+    <Function>G3_PSlew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>32</ParameterGridItemIndex>
+    <Function>G3_NSlew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>33</ParameterGridItemIndex>
+    <Function>SP_DGain</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>34</ParameterGridItemIndex>
+    <Function>SP_RGain</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>35</ParameterGridItemIndex>
+    <Function>SP_NGain</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>36</ParameterGridItemIndex>
+    <Function>Mute_Slew</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>37</ParameterGridItemIndex>
+    <Function>ID</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>38</ParameterGridItemIndex>
+    <Function>VER</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <ParameterGridItemIndex>39</ParameterGridItemIndex>
+    <Function>SamplesPerGain</Function>
+    <FunctionCode />
+    <CodeMode>False</CodeMode>
+    <IsSafeLoad>True</IsSafeLoad>
+    <IsSLGroupL>False</IsSLGroupL>
+    <IsSLGroupM>False</IsSLGroupM>
+    <Comment />
+    <VariableName>WP_Enable</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>WP_VIN_Start</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>WP_VIN_End</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>WP_Addr</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>WP_Len</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>WP_VIN</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>WP_Gain</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>WP_Pitch_Pts</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G0_Enable</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G0_Pts</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G0_VIN</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G0_PSlew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G0_NSlew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G1_Enable</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G1_Pts</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G1_VIN</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G1_PSlew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G1_NSlew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G2_Enable</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G2_Pts</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G2_VIN</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G2_PSlew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G2_NSlew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G3_Enable</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G3_Pts</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G3_VIN</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G3_PSlew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>G3_NSlew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>SP_DGain</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>SP_RGain</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>SP_NGain</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>ID</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>VER</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>Mute_Slew</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <VariableName>SamplesPerGain</VariableName>
+    <Runtime>True</Runtime>
+    <Value>0</Value>
+    <ControlGridIndex>0</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>1</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>2</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>3</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>4</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>5</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>6</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>7</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>8</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>9</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>10</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>11</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>12</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>13</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>14</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>15</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>16</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>17</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>18</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>19</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>20</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>21</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>22</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>23</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>24</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>25</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>26</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>27</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>28</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>29</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>30</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>31</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>32</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>33</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <ControlGridIndex>34</ControlGridIndex>
+    <Value>0</Value>
+    <Min>-100</Min>
+    <Max>100</Max>
+    <Step>1</Step>
+    <BufferName>Pitch_Tab</BufferName>
+    <Runtime>True</Runtime>
+    <Value>20</Value>
+    <BufferName>G0_Tab</BufferName>
+    <Runtime>True</Runtime>
+    <Value>40</Value>
+    <BufferName>G1_Tab</BufferName>
+    <Runtime>True</Runtime>
+    <Value>40</Value>
+    <BufferName>G2_Tab</BufferName>
+    <Runtime>True</Runtime>
+    <Value>40</Value>
+    <BufferName>G3_Tab</BufferName>
+    <Runtime>True</Runtime>
+    <Value>40</Value>
+    <BufferControlGridIndexNew>0</BufferControlGridIndexNew>
+    <BufferSize>20</BufferSize>
+    <Values>0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0</Values>
+    <BufferControlGridIndexNew>1</BufferControlGridIndexNew>
+    <BufferSize>40</BufferSize>
+    <Values>0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0</Values>
+    <BufferControlGridIndexNew>2</BufferControlGridIndexNew>
+    <BufferSize>40</BufferSize>
+    <Values>0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0</Values>
+    <BufferControlGridIndexNew>3</BufferControlGridIndexNew>
+    <BufferSize>40</BufferSize>
+    <Values>0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0</Values>
+    <BufferControlGridIndexNew>4</BufferControlGridIndexNew>
+    <BufferSize>40</BufferSize>
+    <Values>0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0</Values>
+    <MemSizeGridType>State</MemSizeGridType>
+    <MemSize>200+BlockSize * 8</MemSize>
+    <MemSizeGridType>State B</MemSizeGridType>
+    <MemSize>0</MemSize>
+    <MemSizeGridType>State C</MemSizeGridType>
+    <MemSize>0</MemSize>
+    <MemSizeGridType>State (Ext Pre)</MemSizeGridType>
+    <MemSize>0</MemSize>
+    <MemSizeGridType>Scratch (PM)</MemSizeGridType>
+    <MemSize>0</MemSize>
+    <MemSizeGridType>Scratch (DM)</MemSizeGridType>
+    <MemSize>0</MemSize>
+    <ParamEnd>End</ParamEnd>
+  </ParamControl>
+</MainTab>

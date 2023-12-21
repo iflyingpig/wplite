@@ -1,0 +1,98 @@
+/*
+** Copyright (C) 2000-2013 Analog Devices Inc., All Rights Reserved.
+**
+** LDF for SigmaStudio for SHARC external modules
+**
+** 
+** 
+*/
+
+/*
+** Define a linked library list.
+*/
+$LIBRARIES =
+
+    libcc.dlb
+   ,libc.dlb
+   ,libio_lite.dlb
+   ,libcpp.dlb
+   ,libosal_noos.dlb
+   ,libprofile.dlb
+   ,libssl.dlb
+   ,libdsp.dlb
+   ;
+
+/*
+** Define a linked objects list.
+*/
+$OBJECTS =
+
+   $COMMAND_LINE_OBJECTS
+   ;
+
+/*
+** List of all objects and libraries.
+*/
+$OBJS_LIBS = $OBJECTS, $LIBRARIES;
+
+
+MEMORY
+{
+
+  MEM_TEXT { START(0x00000000) END (0x0003FFFF) TYPE(PM RAM) WIDTH(48) }
+  MEM_DATA { START(0x00060000) END (0x000BFFFF) TYPE(DM RAM) WIDTH(32) }
+  MEM_BSZ  { START(0x000C0000) END (0x011FFFFF) TYPE(DM RAM) WIDTH(32) }
+  MEM_VISA { START(0x02400000) END (0x024FFFFF) TYPE(SW RAM) WIDTH(16) }
+
+} /* MEMORY */
+
+
+DYNAMIC p0
+{
+   OUTPUT($COMMAND_LINE_OUTPUT_FILE)
+   KEEP(_BPROCESS_ASD_WP)
+   KEEP(_INIT_ASD_WP)
+   
+   SECTIONS
+   {
+
+
+
+      ss4sh_code_a SW
+      {
+         INPUT_SECTIONS( $OBJS_LIBS(adi_fast_prio0_code) )
+         INPUT_SECTIONS( $OBJS_LIBS(adi_slow_noprio_code) )
+         INPUT_SECTIONS( $OBJS_LIBS(seg_int_code) )
+         INPUT_SECTIONS( $OBJS_LIBS(seg_pmco) )
+         INPUT_SECTIONS( $OBJS_LIBS(seg_init) )
+         INPUT_SECTIONS( $OBJS_LIBS(seg_swco) )
+
+      } > MEM_VISA
+
+      ss4sh_code_b SW
+      {
+
+      } > MEM_VISA
+
+
+
+      ss4sh_param
+      {
+         INPUT_SECTIONS( $OBJS_LIBS(seg_pmda) )
+         INPUT_SECTIONS( $OBJS_LIBS(seg_dmda) )
+         INPUT_SECTIONS( $OBJS_LIBS(seg_int_data) )
+         INPUT_SECTIONS( $OBJS_LIBS(seg_vtbl .rtti .cht .edt) )
+         INPUT_SECTIONS( $OBJS_LIBS(adi_fast_prio0_r) )
+         INPUT_SECTIONS( $OBJS_LIBS(adi_fast_prio1_r) )
+         
+      } > MEM_DATA
+      
+      
+      ss4sh_version
+      {
+         INPUT_SECTIONS( $OBJS_LIBS(ss4sh_version) )
+         
+      } > MEM_DATA
+
+   } /* SECTIONS */
+} /* p0 */

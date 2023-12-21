@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<root>
+    <installedComponents>
+        <component id="com.analog.swmodule.SigmaStudioForSHARC.sharc.plugin.214xx" name="SigmaStudio For SHARC Plug-In For ADSP-214xx" version="2.2.0" visible="true">
+            <component-description><![CDATA[This component provides the support required for SigmaStudio for SHARC Plug-In development for SHARC ADSP-214xx processors.]]></component-description>
+            <product name="SigmaStudio For SHARC" version="2.2.0"/>
+        </component>
+    </installedComponents>
+    <configurations>
+    </configurations>
+</root>

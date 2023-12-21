@@ -1,0 +1,12 @@
+{
+    "name": "ASD_WP",
+    "CCES": "2.9.2",
+    "SigmaStudio": "4.6",
+    "platform": "ADSP-214xx",
+    "project": "../Source/ASD_WP_21489",
+    "binary_from_CCES": "../Source/ASD_WP_21489/Release/ASD_WP.dxe",
+    "binary_for_ssg": "../Source/ASD_WP_21489/module_files/GUI/ASD_WP.dyn",
+    "ssg": "../Source/ASD_WP_21489/module_files/GUI/ASD_WP_1_4_21489.ssg",
+    "dll": "ASD_WP_21489.dll",
+    "supportEval": true
+}
