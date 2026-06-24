@@ -89,7 +89,7 @@ float32_t  WP_Get_Table_Value(float32_t *f32p_lut,
             if(f32p_lut[s32_i * 2] >= f32_x_in)
             {
                 /* Avoid divide by zero */
-                if (f32p_lut[s32_i * 2 + 1] != f32p_lut[(s32_i - 1) * 2 + 1])
+                if (f32p_lut[s32_i * 2] != f32p_lut[(s32_i - 1) * 2])
                 {
                     /* Position is calculated by odd index */
                     f32_position = (f32_x_in - f32p_lut[(s32_i - 1) * 2]) / (f32p_lut[s32_i * 2] - f32p_lut[(s32_i - 1) * 2]);
@@ -283,11 +283,11 @@ void WP_Process(SSBlockAlgo* pBlkAlgoInfo,
                             }
                             else if(f32_vin < f32_value_min)
                             {
-                                f32_temp_gain = pParam->DGn[s32_dg_idx].f32a_DG_Curve[0];
+                                f32_temp_gain = pParam->DGn[s32_dg_idx].f32a_DG_Curve[1];
                             }
                             else
                             {
-                                f32_temp_gain = pParam->DGn[s32_dg_idx].f32a_DG_Curve[pParam->DGn[s32_dg_idx].s32_DG_Pts - 1];
+                                f32_temp_gain = pParam->DGn[s32_dg_idx].f32a_DG_Curve[pParam->DGn[s32_dg_idx].s32_DG_Pts * 2 - 1];
                             }
 
                             /* perform dynamic gain slew control */
@@ -420,27 +420,7 @@ void BPROCESS_ASD_WP_LITE (SSBlockAlgo* pBlkAlgoInfo)
 
     if (s32_Is_Enable == 1)
     {
-        switch(pParam->MISC.s32_SamplesPerGain)
-        {
-            case 0:
-                pState->u32_SamplesPerGain = N_SAMPLES_PER_GAIN_1;
-                break;
-            case 1:
-                pState->u32_SamplesPerGain = N_SAMPLES_PER_GAIN_1;
-                break;
-            case 2:
-                pState->u32_SamplesPerGain = N_SAMPLES_PER_GAIN_4;
-                break;
-            case 3:
-                pState->u32_SamplesPerGain = N_SAMPLES_PER_GAIN_8;
-                break;
-            case 4:
-                pState->u32_SamplesPerGain = N_SAMPLES_PER_GAIN_16;
-                break;
-            default:
-                pState->u32_SamplesPerGain = N_SAMPLES_PER_GAIN_1;
-                break;
-        }
+        pState->u32_SamplesPerGain = N_SAMPLES_PER_GAIN_1;
 
         pState->f32_GainDivisor = pState->f32_blocksize_inv * (float)pState->u32_SamplesPerGain;
 

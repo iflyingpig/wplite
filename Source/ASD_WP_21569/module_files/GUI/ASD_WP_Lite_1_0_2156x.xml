@@ -49,7 +49,6 @@ version="2.0.0.0">
 		<parameter name="Mute_Slew" isbuffer="NO" format="INT" />
 		<parameter name="ID" isbuffer="NO" format="INT" />
 		<parameter name="VER" isbuffer="NO" format="INT" />
-	    <parameter name="SamplesPerGain" isbuffer="NO" format="INT" />
 		<pin type="DATA" direction="INPUT" />
 		<pin type="DATA" direction="INPUT" />
 		<pin type="DATA" direction="INPUT" />

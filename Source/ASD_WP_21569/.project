@@ -45,42 +45,42 @@
 		<link>
 			<name>Module_Src/adi_wavplayer_common.h</name>
 			<type>1</type>
-			<location>C:/jzhu/Work/AAS_fw/asd_wp_lite/Source/Module_Src/adi_wavplayer_common.h</location>
+			<locationURI>PARENT-1-PROJECT_LOC/Module_Src/adi_wavplayer_common.h</locationURI>
 		</link>
 		<link>
 			<name>Module_Src/asd_wp_lite.c</name>
 			<type>1</type>
-			<location>C:/jzhu/Work/AAS_fw/asd_wp_lite/Source/Module_Src/asd_wp_lite.c</location>
+			<locationURI>PARENT-1-PROJECT_LOC/Module_Src/asd_wp_lite.c</locationURI>
 		</link>
 		<link>
 			<name>Module_Src/asd_wp_lite.h</name>
 			<type>1</type>
-			<location>C:/jzhu/Work/AAS_fw/asd_wp_lite/Source/Module_Src/asd_wp_lite.h</location>
+			<locationURI>PARENT-1-PROJECT_LOC/Module_Src/asd_wp_lite.h</locationURI>
 		</link>
 		<link>
 			<name>Module_Src/pcm_conversion.c</name>
 			<type>1</type>
-			<location>C:/jzhu/Work/AAS_fw/asd_wp_lite/Source/Module_Src/pcm_conversion.c</location>
+			<locationURI>PARENT-1-PROJECT_LOC/Module_Src/pcm_conversion.c</locationURI>
 		</link>
 		<link>
 			<name>Module_Src/pcm_conversion.h</name>
 			<type>1</type>
-			<location>C:/jzhu/Work/AAS_fw/asd_wp_lite/Source/Module_Src/pcm_conversion.h</location>
+			<locationURI>PARENT-1-PROJECT_LOC/Module_Src/pcm_conversion.h</locationURI>
 		</link>
 		<link>
 			<name>Module_Src/wp_lib.c</name>
 			<type>1</type>
-			<location>C:/jzhu/Work/AAS_fw/asd_wp_lite/Source/Module_Src/wp_lib.c</location>
+			<locationURI>PARENT-1-PROJECT_LOC/Module_Src/wp_lib.c</locationURI>
 		</link>
 		<link>
 			<name>Module_Src/wp_lib.h</name>
 			<type>1</type>
-			<location>C:/jzhu/Work/AAS_fw/asd_wp_lite/Source/Module_Src/wp_lib.h</location>
+			<locationURI>PARENT-1-PROJECT_LOC/Module_Src/wp_lib.h</locationURI>
 		</link>
 		<link>
 			<name>Module_Src/wp_lite_lib_extern.h</name>
 			<type>1</type>
-			<location>C:/jzhu/Work/AAS_fw/asd_wp_lite/Source/Module_Src/wp_lite_lib_extern.h</location>
+			<locationURI>PARENT-1-PROJECT_LOC/Module_Src/wp_lite_lib_extern.h</locationURI>
 		</link>
 	</linkedResources>
 </projectDescription>

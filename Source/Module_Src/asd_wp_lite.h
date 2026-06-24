@@ -153,7 +153,6 @@ typedef struct MISC_UI
     int32_t         s32_Mute_Slew_Num;                  /* Mute slew number */
     int32_t         s32_Module_UID;                     /* Module ID */
     int32_t         s32_Module_VER;                     /* Module Version */
-    int32_t         s32_SamplesPerGain;
 }MISC_UI_t;
 
 typedef struct ASD_WP_PARAM

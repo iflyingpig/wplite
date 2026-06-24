@@ -19,12 +19,12 @@
 							<tool id="sharc.toolchain.assembler.1191277726" name="CrossCore SHARC Assembler" superClass="sharc.toolchain.assembler">
 								<option id="assembler.option.debugcode.1957903218" name="Generate debug information (-g)" superClass="assembler.option.debugcode" useByScannerDiscovery="false"/>
 								<option id="assembler.option.proc.291760652" name="-proc" superClass="assembler.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="assembler.option.sirevision.930137054" name="-si-revision" superClass="assembler.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="assembler.option.preprocessdefs.628477310" name="Preprocessor definitions (-D):" superClass="assembler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="assembler.option.sirevision.930137054" name="-si-revision" superClass="assembler.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="assembler.option.preprocessdefs.628477310" name="Preprocessor definitions (-D):" superClass="assembler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="_DEBUG"/>
 								</option>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="assembler.option.additionaldirectories.1882284549" name="Additional include directories (-I):" superClass="assembler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
+								<option id="assembler.option.additionaldirectories.1882284549" name="Additional include directories (-I):" superClass="assembler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
 									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/system}&quot;"/>
 								</option>
 								<inputType id="assembler.input.1543825632" name="Assembler Source" superClass="assembler.input"/>
@@ -33,18 +33,17 @@
 								<option id="compiler.option.optimization.1084431968" name="Enable optimization (-O)" superClass="compiler.option.optimization" useByScannerDiscovery="false" value="true" valueType="boolean"/>
 								<option id="compiler.option.debugcode.269363253" name="Generate debug information (-g)" superClass="compiler.option.debugcode" useByScannerDiscovery="false"/>
 								<option id="compiler.option.proc.236025054" name="-proc" superClass="compiler.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="compiler.option.sirevision.1948353887" name="-si-revision" superClass="compiler.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="compiler.option.preprocessdefs.1891140525" name="Preprocessor definitions (-D):" superClass="compiler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="compiler.option.sirevision.1948353887" name="-si-revision" superClass="compiler.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="compiler.option.preprocessdefs.1891140525" name="Preprocessor definitions (-D):" superClass="compiler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="_DEBUG"/>
 								</option>
 								<option id="compiler.option.coreid.983088302" name="Specify the core Id (-DCORE[A|B|0-2])" superClass="compiler.option.coreid" useByScannerDiscovery="false" value="0" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="compiler.option.additionaldirectories.1633122887" name="Additional include directories (-I):" superClass="compiler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
-									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Include&quot;"/>
-									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Common/basicops/src&quot;"/>
+								<option id="compiler.option.additionaldirectories.1633122887" name="Additional include directories (-I):" superClass="compiler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;C:\Analog Devices\SoftwareModules\SigmaStudioForSHARC-SH-Rel2.2.0\Target\ExtModules\Include&quot;"/>
 								</option>
 								<option id="compiler.option.compilerswitch.940203554" name="Compiler Switch" superClass="compiler.option.compilerswitch" useByScannerDiscovery="false" value="false" valueType="boolean"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="sharc.compiler.option.additionaloptions.1983379428" name="Additional options:" superClass="sharc.compiler.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
+								<option id="sharc.compiler.option.additionaloptions.1983379428" name="Additional options:" superClass="sharc.compiler.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
 									<listOptionValue builtIn="false" value="+no_main_calls_exit"/>
 								</option>
 								<inputType id="compiler.inputType.635510714" name="C/C++ Source" superClass="compiler.inputType"/>
@@ -54,16 +53,16 @@
 								<option id="linker.option.eliminateunused.1078805162" name="Eliminate unused objects (-e)" superClass="linker.option.eliminateunused" useByScannerDiscovery="false"/>
 								<option id="linker.option.usedbglib.878199488" name="Use Debug System libraries (-add-debug-libpaths)" superClass="linker.option.usedbglib" useByScannerDiscovery="false"/>
 								<option id="linker.option.proc.9508919" name="-proc" superClass="linker.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="linker.option.sirevision.524400406" name="-si-revision" superClass="linker.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="linker.option.preprocessdefs.1439270798" name="Preprocessor definitions (-MD)" superClass="linker.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="linker.option.sirevision.524400406" name="-si-revision" superClass="linker.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="linker.option.preprocessdefs.1439270798" name="Preprocessor definitions (-MD)" superClass="linker.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="DEBUG"/>
 								</option>
 								<option id="linker.option.ldfprocessing.ldffile.508521651" name="Custom LDF (-T)" superClass="linker.option.ldfprocessing.ldffile" useByScannerDiscovery="false" value="&quot;${workspace_loc:/${ProjName}/custom_ldf/ASD_WP.ldf}&quot;" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="linker.option.srchdir.208873392" name="Library search directories (-L):" superClass="linker.option.srchdir" useByScannerDiscovery="false" valueType="libPaths">
-									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Common/basicops/Lib&quot;"/>
+								<option id="linker.option.srchdir.208873392" name="Library search directories (-L):" superClass="linker.option.srchdir" useByScannerDiscovery="false" valueType="libPaths">
+									<listOptionValue builtIn="false" value="&quot;C:\Analog Devices\SoftwareModules\SigmaStudioForSHARC-SH-Rel2.2.0\Target\ExtModules\Common\basicops\Lib&quot;"/>
 								</option>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="sharc.linker.option.additionaloptions.1790121624" name="Additional options for the linker:" superClass="sharc.linker.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
+								<option id="sharc.linker.option.additionaloptions.1790121624" name="Additional options for the linker:" superClass="sharc.linker.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
 									<listOptionValue builtIn="false" value="-gis,."/>
 									<listOptionValue builtIn="false" value="-nomemcheck"/>
 									<listOptionValue builtIn="false" value="basicops_214xx.dlb"/>
@@ -74,12 +73,12 @@
 							</tool>
 							<tool id="sharc.toolchain.archiver.781000595" name="CrossCore SHARC Archiver" superClass="sharc.toolchain.archiver">
 								<option id="archiver.option.proc.241164286" name="-proc" superClass="archiver.option.proc" value=" ADSP-21489" valueType="string"/>
-								<option id="archiver.option.sirevision.525928526" name="-si-revision" superClass="archiver.option.sirevision" value=" any" valueType="string"/>
+								<option id="archiver.option.sirevision.525928526" name="-si-revision" superClass="archiver.option.sirevision" value=" none" valueType="string"/>
 							</tool>
 							<tool id="sharc.toolchain.loader.848677107" name="CrossCore SHARC Loader" superClass="sharc.toolchain.loader">
 								<option id="loader.option.proc.1493233373" name="-proc" superClass="loader.option.proc" value=" ADSP-21489" valueType="string"/>
-								<option id="loader.option.sirevision.1885310293" name="-si-revision" superClass="loader.option.sirevision" value=" any" valueType="string"/>
-								<option id="sharc.loader.option.kernelfile.487251498" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" value="C:\Analog Devices\CrossCore Embedded Studio 2.10.0\SHARC\ldr\489_prom.dxe" valueType="string"/>
+								<option id="loader.option.sirevision.1885310293" name="-si-revision" superClass="loader.option.sirevision" value=" none" valueType="string"/>
+								<option id="sharc.loader.option.kernelfile.487251498" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" value="C:\Analog Devices\CrossCore Embedded Studio 2.9.3\SHARC\ldr\489_prom.dxe" valueType="string"/>
 							</tool>
 							<tool id="sharc.toolchain.deviceprogrammer.1763080040" name="CrossCore SHARC Device Programmer" superClass="sharc.toolchain.deviceprogrammer">
 								<option id="deviceprogrammer.option.proc.1025012987" name="-proc" superClass="deviceprogrammer.option.proc" value=" ADSP-21489" valueType="string"/>
@@ -128,12 +127,12 @@
 							<tool id="sharc.toolchain.assembler.859783122" name="CrossCore SHARC Assembler" superClass="sharc.toolchain.assembler">
 								<option id="assembler.option.debugcode.812034044" name="Generate debug information (-g)" superClass="assembler.option.debugcode" useByScannerDiscovery="false" value="false" valueType="boolean"/>
 								<option id="assembler.option.proc.368640385" name="-proc" superClass="assembler.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="assembler.option.sirevision.58918014" name="-si-revision" superClass="assembler.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="assembler.option.preprocessdefs.136524146" name="Preprocessor definitions (-D):" superClass="assembler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="assembler.option.sirevision.58918014" name="-si-revision" superClass="assembler.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="assembler.option.preprocessdefs.136524146" name="Preprocessor definitions (-D):" superClass="assembler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="NDEBUG"/>
 								</option>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="assembler.option.additionaldirectories.399396193" name="Additional include directories (-I):" superClass="assembler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
+								<option id="assembler.option.additionaldirectories.399396193" name="Additional include directories (-I):" superClass="assembler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
 									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/system}&quot;"/>
 								</option>
 								<inputType id="assembler.input.1688979934" name="Assembler Source" superClass="assembler.input"/>
@@ -142,23 +141,22 @@
 								<option id="compiler.option.optimization.1538357123" name="Enable optimization (-O)" superClass="compiler.option.optimization" useByScannerDiscovery="false" value="true" valueType="boolean"/>
 								<option id="compiler.option.debugcode.1318826588" name="Generate debug information (-g)" superClass="compiler.option.debugcode" useByScannerDiscovery="false" value="false" valueType="boolean"/>
 								<option id="compiler.option.proc.1206219408" name="-proc" superClass="compiler.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="compiler.option.sirevision.350553907" name="-si-revision" superClass="compiler.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="compiler.option.preprocessdefs.589996797" name="Preprocessor definitions (-D):" superClass="compiler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="compiler.option.sirevision.350553907" name="-si-revision" superClass="compiler.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="compiler.option.preprocessdefs.589996797" name="Preprocessor definitions (-D):" superClass="compiler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="EVALUATIONx"/>
 									<listOptionValue builtIn="false" value="NDEBUG"/>
 								</option>
 								<option id="compiler.option.coreid.1126903272" name="Specify the core Id (-DCORE[A|B|0-2])" superClass="compiler.option.coreid" useByScannerDiscovery="false" value="0" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="compiler.option.additionaldirectories.1065672674" name="Additional include directories (-I):" superClass="compiler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
-									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Include&quot;"/>
-									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Common/basicops/src&quot;"/>
+								<option id="compiler.option.additionaldirectories.1065672674" name="Additional include directories (-I):" superClass="compiler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;C:\Analog Devices\SoftwareModules\SigmaStudioForSHARC-SH-Rel2.2.0\Target\ExtModules\Include&quot;"/>
 								</option>
 								<option id="compiler.option.compilerswitch.848404213" name="Compiler Switch" superClass="compiler.option.compilerswitch" useByScannerDiscovery="false" value="false" valueType="boolean"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="sharc.compiler.option.additionaloptions.1058707467" name="Additional options:" superClass="sharc.compiler.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
+								<option id="sharc.compiler.option.additionaloptions.1058707467" name="Additional options:" superClass="sharc.compiler.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
 									<listOptionValue builtIn="false" value="+no_main_calls_exit"/>
 								</option>
-								<option id="compiler.option.interprocdoptim.751468064" name="Interprocedural optimization (-ipa)" superClass="compiler.option.interprocdoptim" value="true" valueType="boolean"/>
-								<option id="compiler.option.inlining.1891082297" name="Inlining (fewer calls but larger code image)" superClass="compiler.option.inlining" value="compiler.option.inlining.enumerated.automatic" valueType="enumerated"/>
+								<option id="compiler.option.interprocdoptim.751468064" name="Interprocedural optimization (-ipa)" superClass="compiler.option.interprocdoptim" useByScannerDiscovery="false" value="true" valueType="boolean"/>
+								<option id="compiler.option.inlining.1891082297" name="Inlining (fewer calls but larger code image)" superClass="compiler.option.inlining" useByScannerDiscovery="false" value="compiler.option.inlining.enumerated.automatic" valueType="enumerated"/>
 								<inputType id="compiler.inputType.1364672762" name="C/C++ Source" superClass="compiler.inputType"/>
 							</tool>
 							<tool id="sharc.toolchain.linker.1976719756" name="CrossCore SHARC Linker" superClass="sharc.toolchain.linker">
@@ -166,16 +164,16 @@
 								<option id="linker.option.eliminateunused.737042776" name="Eliminate unused objects (-e)" superClass="linker.option.eliminateunused" useByScannerDiscovery="false" value="true" valueType="boolean"/>
 								<option id="linker.option.usedbglib.2015319880" name="Use Debug System libraries (-add-debug-libpaths)" superClass="linker.option.usedbglib" useByScannerDiscovery="false" value="false" valueType="boolean"/>
 								<option id="linker.option.proc.13071859" name="-proc" superClass="linker.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="linker.option.sirevision.2030584769" name="-si-revision" superClass="linker.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="linker.option.preprocessdefs.960902276" name="Preprocessor definitions (-MD)" superClass="linker.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="linker.option.sirevision.2030584769" name="-si-revision" superClass="linker.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="linker.option.preprocessdefs.960902276" name="Preprocessor definitions (-MD)" superClass="linker.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="RELEASE"/>
 								</option>
-								<option id="linker.option.ldfprocessing.ldffile.1069567098" name="Custom LDF (-T)" superClass="linker.option.ldfprocessing.ldffile" useByScannerDiscovery="false" value="&quot;${workspace_loc:/${ProjName}/custom_ldf/ASD_WP.ldf}&quot;" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="linker.option.srchdir.1340095975" name="Library search directories (-L):" superClass="linker.option.srchdir" useByScannerDiscovery="false" valueType="libPaths">
-									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Common/basicops/Lib&quot;"/>
+								<option id="linker.option.ldfprocessing.ldffile.1069567098" name="Custom LDF (-T)" superClass="linker.option.ldfprocessing.ldffile" useByScannerDiscovery="false" value="&quot;${workspace_loc:/${ProjName}/custom_ldf/ASD_WP_LITE.ldf}&quot;" valueType="string"/>
+								<option id="linker.option.srchdir.1340095975" name="Library search directories (-L):" superClass="linker.option.srchdir" useByScannerDiscovery="false" valueType="libPaths">
+									<listOptionValue builtIn="false" value="&quot;C:\Analog Devices\SoftwareModules\SigmaStudioForSHARC-SH-Rel2.2.0\Target\ExtModules\Common\basicops\Lib&quot;"/>
 								</option>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="sharc.linker.option.additionaloptions.1512288264" name="Additional options for the linker:" superClass="sharc.linker.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
+								<option id="sharc.linker.option.additionaloptions.1512288264" name="Additional options for the linker:" superClass="sharc.linker.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
 									<listOptionValue builtIn="false" value="-gis,."/>
 									<listOptionValue builtIn="false" value="-nomemcheck"/>
 									<listOptionValue builtIn="false" value="basicops_214xx.dlb"/>
@@ -186,12 +184,12 @@
 							</tool>
 							<tool id="sharc.toolchain.archiver.77539179" name="CrossCore SHARC Archiver" superClass="sharc.toolchain.archiver">
 								<option id="archiver.option.proc.1200392144" name="-proc" superClass="archiver.option.proc" value=" ADSP-21489" valueType="string"/>
-								<option id="archiver.option.sirevision.648847572" name="-si-revision" superClass="archiver.option.sirevision" value=" any" valueType="string"/>
+								<option id="archiver.option.sirevision.648847572" name="-si-revision" superClass="archiver.option.sirevision" value=" none" valueType="string"/>
 							</tool>
 							<tool id="sharc.toolchain.loader.779298925" name="CrossCore SHARC Loader" superClass="sharc.toolchain.loader">
 								<option id="loader.option.proc.860521401" name="-proc" superClass="loader.option.proc" value=" ADSP-21489" valueType="string"/>
-								<option id="loader.option.sirevision.247351712" name="-si-revision" superClass="loader.option.sirevision" value=" any" valueType="string"/>
-								<option id="sharc.loader.option.kernelfile.295799024" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" value="C:\Analog Devices\CrossCore Embedded Studio 2.10.0\SHARC\ldr\489_prom.dxe" valueType="string"/>
+								<option id="loader.option.sirevision.247351712" name="-si-revision" superClass="loader.option.sirevision" value=" none" valueType="string"/>
+								<option id="sharc.loader.option.kernelfile.295799024" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" value="C:\Analog Devices\CrossCore Embedded Studio 2.9.3\SHARC\ldr\489_prom.dxe" valueType="string"/>
 							</tool>
 							<tool id="sharc.toolchain.deviceprogrammer.1460557562" name="CrossCore SHARC Device Programmer" superClass="sharc.toolchain.deviceprogrammer">
 								<option id="deviceprogrammer.option.proc.128147732" name="-proc" superClass="deviceprogrammer.option.proc" value=" ADSP-21489" valueType="string"/>
@@ -240,12 +238,12 @@
 							<tool id="sharc.toolchain.assembler.1888277209" name="CrossCore SHARC Assembler" superClass="sharc.toolchain.assembler">
 								<option id="assembler.option.debugcode.54094613" name="Generate debug information (-g)" superClass="assembler.option.debugcode" useByScannerDiscovery="false"/>
 								<option id="assembler.option.proc.340538603" name="-proc" superClass="assembler.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="assembler.option.sirevision.409771092" name="-si-revision" superClass="assembler.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="assembler.option.preprocessdefs.689911097" name="Preprocessor definitions (-D):" superClass="assembler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="assembler.option.sirevision.409771092" name="-si-revision" superClass="assembler.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="assembler.option.preprocessdefs.689911097" name="Preprocessor definitions (-D):" superClass="assembler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="_DEBUG"/>
 								</option>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="assembler.option.additionaldirectories.1690017114" name="Additional include directories (-I):" superClass="assembler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
+								<option id="assembler.option.additionaldirectories.1690017114" name="Additional include directories (-I):" superClass="assembler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
 									<listOptionValue builtIn="false" value="&quot;${workspace_loc:/${ProjName}/system}&quot;"/>
 								</option>
 								<inputType id="assembler.input.813545458" name="Assembler Source" superClass="assembler.input"/>
@@ -254,19 +252,19 @@
 								<option id="compiler.option.optimization.1308740819" name="Enable optimization (-O)" superClass="compiler.option.optimization" useByScannerDiscovery="false"/>
 								<option id="compiler.option.debugcode.1498071688" name="Generate debug information (-g)" superClass="compiler.option.debugcode" useByScannerDiscovery="false"/>
 								<option id="compiler.option.proc.1615164011" name="-proc" superClass="compiler.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="compiler.option.sirevision.650066153" name="-si-revision" superClass="compiler.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="compiler.option.preprocessdefs.465800695" name="Preprocessor definitions (-D):" superClass="compiler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="compiler.option.sirevision.650066153" name="-si-revision" superClass="compiler.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="compiler.option.preprocessdefs.465800695" name="Preprocessor definitions (-D):" superClass="compiler.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="ASD_WP_DEBUG_WRAPPER"/>
 									<listOptionValue builtIn="false" value="_DEBUG"/>
 								</option>
 								<option id="compiler.option.coreid.1170478366" name="Specify the core Id (-DCORE[A|B|0-2])" superClass="compiler.option.coreid" useByScannerDiscovery="false" value="0" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="compiler.option.additionaldirectories.1947224415" name="Additional include directories (-I):" superClass="compiler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
+								<option id="compiler.option.additionaldirectories.1947224415" name="Additional include directories (-I):" superClass="compiler.option.additionaldirectories" useByScannerDiscovery="false" valueType="includePath">
 									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Include&quot;"/>
 									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Common/basicops/src&quot;"/>
 								</option>
 								<option id="compiler.option.compilerswitch.2084254640" name="Compiler Switch" superClass="compiler.option.compilerswitch" useByScannerDiscovery="false" value="false" valueType="boolean"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="sharc.compiler.option.additionaloptions.1661384671" name="Additional options:" superClass="sharc.compiler.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
+								<option id="sharc.compiler.option.additionaloptions.1661384671" name="Additional options:" superClass="sharc.compiler.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
 									<listOptionValue builtIn="false" value="+no_main_calls_exit"/>
 								</option>
 								<inputType id="compiler.inputType.2040389648" name="C/C++ Source" superClass="compiler.inputType"/>
@@ -276,16 +274,16 @@
 								<option id="linker.option.eliminateunused.1286624647" name="Eliminate unused objects (-e)" superClass="linker.option.eliminateunused" useByScannerDiscovery="false"/>
 								<option id="linker.option.usedbglib.1625983714" name="Use Debug System libraries (-add-debug-libpaths)" superClass="linker.option.usedbglib" useByScannerDiscovery="false"/>
 								<option id="linker.option.proc.1316916891" name="-proc" superClass="linker.option.proc" useByScannerDiscovery="false" value=" ADSP-21489" valueType="string"/>
-								<option id="linker.option.sirevision.1093451135" name="-si-revision" superClass="linker.option.sirevision" useByScannerDiscovery="false" value=" any" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="linker.option.preprocessdefs.617442685" name="Preprocessor definitions (-MD)" superClass="linker.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
+								<option id="linker.option.sirevision.1093451135" name="-si-revision" superClass="linker.option.sirevision" useByScannerDiscovery="false" value=" none" valueType="string"/>
+								<option id="linker.option.preprocessdefs.617442685" name="Preprocessor definitions (-MD)" superClass="linker.option.preprocessdefs" useByScannerDiscovery="false" valueType="definedSymbols">
 									<listOptionValue builtIn="false" value="CORE0"/>
 									<listOptionValue builtIn="false" value="DEBUG"/>
 								</option>
 								<option id="linker.option.ldfprocessing.ldffile.1717923827" name="Custom LDF (-T)" superClass="linker.option.ldfprocessing.ldffile" useByScannerDiscovery="false" value="&quot;${workspace_loc:/${ProjName}/custom_ldf/ASD_WP.ldf}&quot;" valueType="string"/>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="linker.option.srchdir.1688057355" name="Library search directories (-L):" superClass="linker.option.srchdir" useByScannerDiscovery="false" valueType="libPaths">
+								<option id="linker.option.srchdir.1688057355" name="Library search directories (-L):" superClass="linker.option.srchdir" useByScannerDiscovery="false" valueType="libPaths">
 									<listOptionValue builtIn="false" value="&quot;${COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC}/Target/ExtModules/Common/basicops/Lib&quot;"/>
 								</option>
-								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="sharc.linker.option.additionaloptions.1618170102" name="Additional options for the linker:" superClass="sharc.linker.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
+								<option id="sharc.linker.option.additionaloptions.1618170102" name="Additional options for the linker:" superClass="sharc.linker.option.additionaloptions" useByScannerDiscovery="false" valueType="stringList">
 									<listOptionValue builtIn="false" value="-gis,."/>
 									<listOptionValue builtIn="false" value="-nomemcheck"/>
 									<listOptionValue builtIn="false" value="basicops_214xx.dlb"/>
@@ -297,12 +295,12 @@
 							</tool>
 							<tool id="sharc.toolchain.archiver.331751106" name="CrossCore SHARC Archiver" superClass="sharc.toolchain.archiver">
 								<option id="archiver.option.proc.457094568" name="-proc" superClass="archiver.option.proc" value=" ADSP-21489" valueType="string"/>
-								<option id="archiver.option.sirevision.491756870" name="-si-revision" superClass="archiver.option.sirevision" value=" any" valueType="string"/>
+								<option id="archiver.option.sirevision.491756870" name="-si-revision" superClass="archiver.option.sirevision" value=" none" valueType="string"/>
 							</tool>
 							<tool id="sharc.toolchain.loader.1915198553" name="CrossCore SHARC Loader" superClass="sharc.toolchain.loader">
 								<option id="loader.option.proc.1079629442" name="-proc" superClass="loader.option.proc" value=" ADSP-21489" valueType="string"/>
-								<option id="loader.option.sirevision.1689972094" name="-si-revision" superClass="loader.option.sirevision" value=" any" valueType="string"/>
-								<option id="sharc.loader.option.kernelfile.1040228470" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" value="C:\Analog Devices\CrossCore Embedded Studio 2.10.0\SHARC\ldr\489_prom.dxe" valueType="string"/>
+								<option id="loader.option.sirevision.1689972094" name="-si-revision" superClass="loader.option.sirevision" value=" none" valueType="string"/>
+								<option id="sharc.loader.option.kernelfile.1040228470" name="Kernel file (-l)" superClass="sharc.loader.option.kernelfile" value="C:\Analog Devices\CrossCore Embedded Studio 2.9.3\SHARC\ldr\489_prom.dxe" valueType="string"/>
 							</tool>
 							<tool id="sharc.toolchain.deviceprogrammer.376517048" name="CrossCore SHARC Device Programmer" superClass="sharc.toolchain.deviceprogrammer">
 								<option id="deviceprogrammer.option.proc.1071490105" name="-proc" superClass="deviceprogrammer.option.proc" value=" ADSP-21489" valueType="string"/>

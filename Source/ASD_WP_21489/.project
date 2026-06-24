@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <projectDescription>
-	<name>ASD_WP</name>
+	<name>ASD_WP_LITE</name>
 	<comment></comment>
 	<projects>
 	</projects>
@@ -40,13 +40,17 @@
 		<link>
 			<name>Module_Src</name>
 			<type>2</type>
-			<locationURI>PARENT-1-PROJECT_LOC/Module_Src</locationURI>
+			<locationURI>copy_PARENT/Module_Src</locationURI>
 		</link>
 	</linkedResources>
 	<variableList>
 		<variable>
 			<name>COM_ANALOG_SWMODULE_SIGMASTUDIOFORSHARC_SHARC_2_2_0_LOC</name>
 			<value>file:/C:/Analog%20Devices/SoftwareModules/SigmaStudioForSHARC-SH-Rel2.2.0</value>
+		</variable>
+		<variable>
+			<name>copy_PARENT</name>
+			<value>$%7BPARENT-2-CCES%7D/jzhu/Work/AAS_fw/wplite/Source</value>
 		</variable>
 	</variableList>
 </projectDescription>

@@ -8,7 +8,7 @@
 
 #include "wp_lib.h"
 
-#include "adi_ss_extmod.h"
+//#include "adi_ss_extmod.h"
 #include "adi_wavplayer_common.h"
 #include "pcm_conversion.h"
 #include "math.h"
@@ -166,7 +166,7 @@ void WP_Read_Flash(int32_t              s32_AudioAddr,
                         }
                         else
                         {
-                            *(f32p_AudioOut + s32_Sample) = *(f32p_AudioOut + s32_BlockSize + s32_Sample)
+                            *(f32p_AudioOut + s32_Sample) = *(f32p_AudioOut + s32_Sample)
                                                             + f32p_AudioSrc[s32_AudioSrcIdx_L] * f32_kaiserSincGain_L
                                                             + f32p_AudioSrc[s32_AudioSrcIdx_R] * f32_kaiserSincGain_R;
                         }

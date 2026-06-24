@@ -1,5 +1,5 @@
 :: Keep these paths up to date as CCES and EZ_Kit versions change
-@SET cces_loc=C:\Analog Devices\CrossCore Embedded Studio 2.10.0
+@SET cces_loc=C:\Analog Devices\CrossCore Embedded Studio 2.9.3
 
 @SET ALG_NAME=%1%
 @SET DYN_NAME=../module_files/GUI/%ALG_NAME%.dyn
