@@ -1,0 +1,67 @@
+<?xml version="1.0" standalone="yes"?>
+<SS4SH name="ss4sh_module_xml" description="SigmaStudio for SHARC Algorithm Designer"
+version="2.0.0.0">
+	<module name="ASD_WP_LITE" block="TRUE">
+		<dlm name="ASD_WP_LITE.dyn" path="." code="SWC"/>
+
+		<parameter name="WP_Enable" isbuffer="NO" format="INT" />
+		<parameter name="WP_VIN_Start" isbuffer="NO" format="FLOAT" />
+		<parameter name="WP_VIN_End" isbuffer="NO" format="FLOAT" />
+		<parameter name="WP_Addr" isbuffer="NO" format="INT" />
+		<parameter name="WP_Len" isbuffer="NO" format="INT" />
+		<parameter name="WP_VIN" isbuffer="NO" format="INT" />
+		<parameter name="WP_Gain" isbuffer="NO" format="FLOAT" />
+		<parameter name="WP_Pitch_Pts" isbuffer="NO" format="INT" />
+		<parameter name="WP_Pitch_Tab" isbuffer="YES" format="FLOAT" />
+		
+		<parameter name="G0_Enable" isbuffer="NO" format="INT" />
+		<parameter name="G0_Pts" isbuffer="NO" format="INT" />
+		<parameter name="G0_VIN" isbuffer="NO" format="INT" />
+		<parameter name="G0_Tab" isbuffer="YES" format="FLOAT" />
+		<parameter name="G0_PSlew" isbuffer="NO" format="INT" />
+		<parameter name="G0_NSlew" isbuffer="NO" format="INT" />
+		
+		<parameter name="G1_Enable" isbuffer="NO" format="INT" />
+		<parameter name="G1_Pts" isbuffer="NO" format="INT" />
+		<parameter name="G1_VIN" isbuffer="NO" format="INT" />
+		<parameter name="G1_Tab" isbuffer="YES" format="FLOAT" />
+		<parameter name="G1_PSlew" isbuffer="NO" format="INT" />
+		<parameter name="G1_NSlew" isbuffer="NO" format="INT" />
+		
+		<parameter name="G2_Enable" isbuffer="NO" format="INT" />
+		<parameter name="G2_Pts" isbuffer="NO" format="INT" />
+		<parameter name="G2_VIN" isbuffer="NO" format="INT" />
+		<parameter name="G2_Tab" isbuffer="YES" format="FLOAT" />
+		<parameter name="G2_PSlew" isbuffer="NO" format="INT" />
+		<parameter name="G2_NSlew" isbuffer="NO" format="INT" />
+		
+		<parameter name="G3_Enable" isbuffer="NO" format="INT" />
+		<parameter name="G3_Pts" isbuffer="NO" format="INT" />
+		<parameter name="G3_VIN" isbuffer="NO" format="INT" />
+		<parameter name="G3_Tab" isbuffer="YES" format="FLOAT" />
+		<parameter name="G3_PSlew" isbuffer="NO" format="INT" />
+		<parameter name="G3_NSlew" isbuffer="NO" format="INT" />
+
+		<parameter name="WP_DGain" isbuffer="NO" format="FLOAT" />
+		<parameter name="WP_RGain" isbuffer="NO" format="FLOAT" />
+		<parameter name="WP_NGain" isbuffer="NO" format="FLOAT" />
+		
+		<parameter name="Mute_Slew" isbuffer="NO" format="INT" />
+		<parameter name="ID" isbuffer="NO" format="INT" />
+		<parameter name="VER" isbuffer="NO" format="INT" />
+		<pin type="DATA" direction="INPUT" />
+		<pin type="DATA" direction="INPUT" />
+		<pin type="DATA" direction="INPUT" />
+		<pin type="DATA" direction="INPUT" />
+		<pin type="DATA" direction="INPUT" />
+		<pin type="DATA" direction="INPUT" />
+		<pin type="DATA" direction="INPUT" />
+		<pin type="DATA" direction="INPUT" />
+	        <pin type="DATA" direction="INPUT" />
+	        <pin type="DATA" direction="INPUT" />
+
+		<pin type="DATA" direction="OUTPUT" />
+		<pin type="DATA" direction="OUTPUT" />
+		<pin type="DATA" direction="OUTPUT" />
+	</module>
+</SS4SH>
